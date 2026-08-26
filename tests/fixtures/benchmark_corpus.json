@@ -1,0 +1,1106 @@
+[
+ {
+  "id": "pubmed:39160349",
+  "source": "pubmed",
+  "title": "Modeling Metformin and Dapagliflozin Pharmacokinetics in Chronic Kidney Disease.",
+  "text": "Chronic kidney disease (CKD) is a complication of diabetes that affects circulating drug concentrations and elimination of drugs from the body. Multiple drugs may be prescribed for treatment of diabetes and co-morbidities, and CKD complicates the pharmacotherapy selection and dosing regimen. Characterizing variations in renal drug clearance using models requires large clinical datasets that are costly and time-consuming to collect. We propose a flexible approach to incorporate impaired renal clearance in pharmacokinetic (PK) models using descriptive statistics and secondary data with mechanistic models and PK first principles. Probability density functions were generated for various drug clearance mechanisms based on the degree of renal impairment and used to estimate the total clearance starting from glomerular filtration for metformin (MET) and dapagliflozin (DAPA). These estimates were integrated with PK models of MET and DAPA for simulations. MET renal clearance decreased proportionally with a reduction in estimated glomerular filtration rate (eGFR) and estimated net tubular transport rates. DAPA total clearance varied little with renal impairment and decreased proportionally to reported non-renal clearance rates. Net tubular transport rates were negative to partially account for low renal clearance compared with eGFR. The estimated clearance values and trends were consistent with MET and DAPA PK characteristics in the literature. Dose adjustment based on reduced clearance levels estimated correspondingly lower doses for MET and DAPA while maintaining desired dose exposure. Estimation of drug clearance rates using descriptive statistics and secondary data with mechanistic models and PK first principles improves modeling of CKD in diabetes and can guide treatment selection.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39160349/",
+  "metadata": {
+   "pmid": "39160349",
+   "journal": "The AAPS journal",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:35271933",
+  "source": "pubmed",
+  "title": "Progression of established non-diabetic chronic kidney disease is halted by metformin treatment in rats.",
+  "text": "Current treatment strategies for chronic kidney disease (CKD) mainly focus on controlling risk factors. Metformin, a first-line drug for type 2 diabetes, exerts beneficial pleiotropic actions beyond its prescribed use and incipient data have revealed protective effects against the development of kidney impairment. This study evaluated the therapeutic efficacy of metformin and canagliflozin, a sodium-glucose cotransporter-2 (SGLT2) inhibitor recently approved by the United States Food and Drug Administration to treat diabetic nephropathy, in slowing the progression of established non-diabetic CKD. Rats with adenine-induced CKD were assigned to different treatment groups to receive either 200 mg/kg metformin, four or five weeks after the start of the adenine diet (established mild-moderate CKD), or 25 mg/kg canagliflozin four weeks after the start of the diet, by daily oral gavage administered during four weeks. Each treatment group was compared to a vehicle group. Chronic adenine dosing resulted in severe CKD in vehicle-treated rats as indicated by a marked rise in serum creatinine levels, a marked decrease in creatinine clearance, and a disturbed mineral metabolism. Metformin, but not canagliflozin, halted functional kidney decline. Additionally, kidneys of metformin-treated animals showed less interstitial area and inflammation as compared to the vehicle group. Proteomic analyses revealed that metformin's kidney-protective effect was associated with the activation of the Hippo signaling pathway, a highly conserved multiprotein kinase cascade that controls tissue development, organ size, cell proliferation, and apoptosis. Thus, metformin demonstrated therapeutic efficacy by halting the progression of established CKD in a rat model.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35271933/",
+  "metadata": {
+   "pmid": "35271933",
+   "journal": "Kidney international",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:31187887",
+  "source": "pubmed",
+  "title": "Metformin: time to review its role and safety in chronic kidney disease.",
+  "text": "\u25a0Metformin is recommended as first-line therapy for type 2 diabetes because of its safety, low cost and potential cardiovascular benefits. \u25a0The use of metformin was previously restricted in people with chronic kidney disease (CKD) - a condition that commonly coexists with diabetes - due to concerns over drug accumulation and metformin-associated lactic acidosis. \u25a0There are limited data from observational studies and small randomised controlled trials to suggest that metformin, independent of its antihyperglycaemic effects, may be associated with lower risk of myocardial infarction, stroke and all-cause mortality in people with type 2 diabetes and CKD. \u25a0Research into the risk of metformin-associated lactic acidosis in CKD has previously been limited and conflicting, resulting in significant variation across international guidelines on the safe prescribing and dosing of metformin at different stages of renal impairment. \u25a0Present-day large scale cohort studies now provide supporting evidence for the safe use of metformin in mild to moderate renal impairment (estimated glomerular filtration rate [eGFR] 30-60\u00a0mL/min/1.73m2 ). However, prescribing metformin in people with severe renal impairment (eGFR\u00a0<\u00a030\u00a0mL/min/1.73m2 ) remains a controversial issue. Due to observed increased risk of lactic acidosis and all-cause mortality in people with type 2 diabetes and severe renal impairment, it is generally recommended that metformin is discontinued if renal function falls below this level or during acute renal deterioration.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31187887/",
+  "metadata": {
+   "pmid": "31187887",
+   "journal": "The Medical journal of Australia",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:38090422",
+  "source": "pubmed",
+  "title": "Metformin-Associated Lactic Acidosis in Individuals Without Chronic Kidney Disease on Therapeutic Dose: A Case Report.",
+  "text": "Metformin-associated lactic acidosis (MALA) is a severe side effect of metformin treatment. We encountered an exceedingly rare case of MALA in a patient taking metformin at recommended doses who had no risk factors except for advanced age. A 77-year-old male with a diagnosis of lactic acidosis was referred to our facility. He was taking 250 mg/day of metformin for diabetes. Although he had no pre-existing chronic kidney disease, he developed acute kidney injury upon admission, leading to the diagnosis of MALA based on the test results and history of metformin use. His lactic acidosis improved without extracorporeal treatment through metformin discontinuation and proper circulatory management. When encountering patients with unexplained lactic acidosis, it is important to consider MALA as part of the differential diagnosis and to confirm the patient's medication history. Specifically, when metformin use is identified, attention should be directed toward the potential for MALA.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38090422/",
+  "metadata": {
+   "pmid": "38090422",
+   "journal": "Cureus",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:34004027",
+  "source": "pubmed",
+  "title": "Does the intact nephron hypothesis provide a reasonable model for metformin dosing in chronic kidney disease?",
+  "text": "This research explored the intact nephron hypothesis (INH) as a model for metformin dosing in patients with chronic kidney disease (CKD). The INH assumes that glomerular filtration rate (GFR) will account for all kidney drug handling even for drugs eliminated by tubular secretion like metformin. We conducted two studies: (1) a regression analysis to explore the relationship between metformin clearance and eGFR metrics, and (2) a joint population pharmacokinetic analysis to test the relationship between metformin renal clearance and gentamicin clearance. The relationship between metformin renal clearance and eGFR metrics and gentamicin clearance was found to be linear, suggesting that a proportional dose reduction based on GFR in patients with CKD is reasonable.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34004027/",
+  "metadata": {
+   "pmid": "34004027",
+   "journal": "British journal of clinical pharmacology",
+   "year": "2021"
+  }
+ },
+ {
+  "id": "pubmed:29716795",
+  "source": "pubmed",
+  "title": "Metformin prevents the development of severe chronic kidney disease and its associated mineral and bone disorder.",
+  "text": "Chronic kidney disease (CKD) causes dysregulation of mineral metabolism, vascular calcification and renal osteodystrophy, an entity called 'CKD-Mineral and Bone Disorder' (CKD-MBD). Here we determine whether metformin, an anti-diabetic drug, exerts favorable effects on progressive, severe CKD and concomitant mineral metabolism disturbances. Rats with CKD-MBD, induced by a 0.25% adenine diet for eight weeks, were treated with 200 mg/kg/day metformin or vehicle from one week after CKD induction onward. Severe, stable CKD along with marked hyperphosphatemia and hypocalcemia developed in these rats which led to arterial calcification and high bone turnover disease. Metformin protected from development toward severe CKD. Metformin-treated rats did not develop hyperphosphatemia or hypocalcemia and this prevented the development of vascular calcification and inhibited the progression toward high bone turnover disease. Kidneys of the metformin group showed significantly less cellular infiltration, fibrosis and inflammation. To study a possible direct effect of metformin on the development of vascular calcification, independent of its effect on renal function, metformin (200 mg/kg/day) or vehicle was dosed for ten weeks to rats with warfarin-induced vascular calcification. The drug did not reduce aorta or small vessel calcification in this animal model. Thus, metformin protected against the development of severe CKD and preserved calcium phosphorus homeostasis. As a result of its beneficial impact on renal function, associated comorbidities such as vascular calcification and high bone turnover disease were also prevented.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29716795/",
+  "metadata": {
+   "pmid": "29716795",
+   "journal": "Kidney international",
+   "year": "2018"
+  }
+ },
+ {
+  "id": "pubmed:21325870",
+  "source": "pubmed",
+  "title": "Metformin: the safest hypoglycaemic agent in chronic kidney disease?",
+  "text": "Metformin is the first-line oral agent in the treatment of type 2 diabetes and has many established benefits, including the reduction of macrovascular complications of diabetes. Its prescription in patients with renal impairment is limited by concerns relating to the theoretical risk of lactic acidosis, a fear which is perpetuated by numerous case reports in which it is implicated. Critical review of this literature calls into question the validity of these claims, with metformin usually acting as an 'innocent bystander' in acutely unwell patients with conditions well recognised to precipitate lactic acidosis such as sepsis or hypovolaemia. In fact, the evidence supports the safe use of appropriate doses of metformin in patients with chronic stable renal impairment, and highlights the important possible greater risks of the alternatives, most notably severe hypoglycaemia in patients taking sulphonylureas and/or insulin and fluid retention in patients taking a thiazolidinedione. Other traditional contraindications to metformin use such as heart failure are also being re-evaluated, as the benefits of metformin in these patients are increasingly recognised. Physicians should weigh this evidence carefully before deciding to withdraw metformin therapy in their patients with stable chronic kidney disease.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21325870/",
+  "metadata": {
+   "pmid": "21325870",
+   "journal": "Nephron. Clinical practice",
+   "year": "2011"
+  }
+ },
+ {
+  "id": "pubmed:32649622",
+  "source": "pubmed",
+  "title": "Chronic kidney disease as a cardiovascular risk factor.",
+  "text": ": Chronic kidney disease (CKD) is a public health threat with impact in cardiovascular risk. All forms of cardiovascular disease and mortality are more common in CKD. Treatment of cardiovascular risk factors, hypertension, dyslipidemia and diabetes is essential for cardiovascular and kidney protection. CKD is a marker of high or very high cardiovascular risk and its presence require early treatment and specific goals. Lifestyle is a pivotal factor, stopping smoking, reducing weight in the overweight or obese, starting regular physical exercise and healthy dietary pattern are recommended. Office BP should be lowered towards 130/80\u200ammHg or even lower if tolerated with sodium restriction and single pill combination, including angiotensin system blocker. Out-of-office BP monitoring, mainly 24-h assessment, is recommended. Diabetes requires treatment from the moment of diagnosis, but prediabetes benefits with lifestyle changes and metformin in patients stage 2 and 3a. iSGLT2 and GLP-1RA are initially recommended in T2D patients with high or very high cardiovascular risk. Concerning dyslipidemia, for patients in stage 4, LDL-C 55\u200amg/dl or less (1.4\u200ammol/l) and an LDL-C reduction of 50% or less from baseline is recommended. In stage 3, LDL-C goal is 70\u200amg/dl or less (1.8\u200ammol/l) and an LDL-C. reduction of at least 50% from baseline. Statins are the lipid-lowering therapy of choice with or without ezetimibe. Higher doses of statins are required as GFR declines. Available evidence suggests that combined PCSK9 inhibitors with maximally tolerated dose of statins may have an emerging role in treatment of dyslipidemia in CKD patients.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32649622/",
+  "metadata": {
+   "pmid": "32649622",
+   "journal": "Journal of hypertension",
+   "year": "2020"
+  }
+ },
+ {
+  "id": "pubmed:20112435",
+  "source": "pubmed",
+  "title": "Predicting the risk of hyperkalemia in patients with chronic kidney disease starting lisinopril.",
+  "text": "PURPOSE: Angiotensin-converting enzyme (ACE) inhibitors are recommended for patients with chronic kidney disease (CKD) because they slow disease progression. But physicians' concerns about the risk of hyperkalemia (elevated serum potassium level), a potentially fatal adverse effect, may limit optimal management with ACE-inhibitors. We synthesized known predictors of hyperkalemia into a prognostic risk score to predict the risk of hyperkalemia. METHODS: We assembled a retrospective cohort of adult patients with possible CKD (at least one estimated glomerular filtration rate (eGFR) value less than 60 ml/min/1.73 m(2)) who started an ACE-inhibitor (i.e., incident users) between 1998 and 2006 at a health maintenance organization. We followed patients for hyperkalemia: (1) potassium value >5.5 mmol/L; or (2) diagnosis code for hyperkalemia. Cox regression synthesized a priori predictors recorded in the electronic medical record into a risk score. RESULTS: We followed 5171 patients and 145 experienced hyperkalemia, a 90-day risk of 2.8%. Predictors included: age, eGFR, diabetes, heart failure, potassium supplements, potassium-sparing diuretics, and a high dose for the ACE-inhibitor (lisinopril). The risk score separated high-risk patients (top quintile, observed risk of 6.9%) from low-risk patients (bottom quintile, observed risk of 0.7%). Predicted and observed risks agreed within 1% for each quintile. The risk increased gradually in relation to declining eGFR with no apparent threshold for contraindicating ACE-inhibitors. CONCLUSIONS: The risk score separated high-risk patients (who may need more intensive laboratory monitoring) from low-risk patients. The risk score should be validated in other populations before it is ready for use in clinical practice.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20112435/",
+  "metadata": {
+   "pmid": "20112435",
+   "journal": "Pharmacoepidemiology and drug safety",
+   "year": "2010"
+  }
+ },
+ {
+  "id": "pubmed:8354016",
+  "source": "pubmed",
+  "title": "Pharmacokinetic drug interactions with ACE inhibitors.",
+  "text": "Angiotensin converting enzyme (ACE) inhibitors which have active moieties excreted mainly in urine require adjustment of either the dose or the interval between doses in patients with moderate to severe renal dysfunction or severe congestive heart failure. Those agents such as temocapril (CS 622) and fosinopril, excreted both in urine and bile, may not require such adjustment. Renal clearance of ACE inhibitors may be reduced and some accumulation may occur in elderly patients with mild renal dysfunction or congestive heart failure. The bioavailability of ACE inhibitors is reduced by concomitant food or antacids which may slow gastric emptying and raise gastric pH. Pharmacokinetic interactions with ACE inhibitors are unlikely in patients receiving thiazide or loop diuretics. When ACE inhibitors are given hyperkalaemia may occur in patients with renal insufficiency, those taking potassium supplements or potassium-sparing diuretics, and in diabetic patients with mild renal impairment. While no pharmacokinetic interaction precludes use of this combination, the pharmacokinetics of some ACE inhibitors are subject to greater variability when patients also receive beta-blockers. Calcium antagonists and ACE inhibitors have additive anti-hypertensive effects and pharmacokinetic interactions between these agents are unlikely. One report exists of a significant effect of coadministered hydralazine on the pharmacokinetics and urinary excretion of lisinopril. Data on interactions between ACE inhibitors and digitalis are contradictory. There is no evidence that the concomitant use of ACE inhibitors and digoxin is associated with an increased risk of digitalis toxicity. ACE inhibitors are mainly excreted by glomerular filtration and renal tubular secretion. Possible interactions between ACE inhibitors and probenecid have been noted, with renal and total body clearance of ACE inhibitors being potentially reduced in the presence of probenecid. Probenecid pretreatment may enhance the pharmacodynamic response of ACE inhibitors. Few but contradictory data exist on the effects of H2-blockers on ACE inhibitor pharmacokinetics and little information is available on interactions between",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8354016/",
+  "metadata": {
+   "pmid": "8354016",
+   "journal": "Clinical pharmacokinetics",
+   "year": "1993"
+  }
+ },
+ {
+  "id": "pubmed:30445841",
+  "source": "pubmed",
+  "title": "Automated safety event monitoring using electronic medical records in a clinical trial setting: Validation study using the VA NEPHRON-D trial.",
+  "text": "BACKGROUND/AIMS: Electronic medical records are now frequently used for capturing patient-level data in clinical trials. Within the Veterans Affairs health care system, electronic medical record data have been widely used in clinical trials to assess eligibility, facilitate referrals for recruitment, and conduct follow-up and safety monitoring. Despite the potential for increased efficiency in using electronic medical records to capture safety data via a centralized algorithm, it is important to evaluate the integrity and accuracy of electronic medical record-captured data. To this end, this investigation assesses data collection, both for general and study-specific safety endpoints, by comparing electronic medical record-based safety monitoring versus safety data collected during the course of the Veterans Affairs Nephropathy in Diabetes (VA NEPHRON-D) clinical trial. METHODS: The VA NEPHRON-D study was a multicenter, double-blind, randomized clinical trial designed to compare the effect of combination therapy (losartan plus lisinopril) versus monotherapy (losartan) on the progression of kidney disease in individuals with diabetes and proteinuria. The trial's safety outcomes included serious adverse events, hyperkalemia, and acute kidney injury. A subset of the participants (~62%, n\u2009=\u2009895) enrolled in the trial's long-term follow-up sub-study and consented to electronic medical record data collection. We applied an automated algorithm to search and capture safety data using the VA Corporate Data Warehouse which houses electronic medical record data. Using study safety data reported during the trial as the gold standard, we evaluated the sensitivity and precision of electronic medical record-based safety data and related treatment effects. RESULTS: The sensitivity of the electronic medical record-based safety for hospitalizations was 65.3% without non-VA hospitalization events and 92.3% with the non-VA hospitalization events included. The sensitivity was only 54.3% for acute kidney injury and 87.3% for hyperkalemia. The precision of electronic medical record-based safety data was 89.4%, 38%, and 63.2% for hospitalization, acute kidney injury, and hyperkalemia, r",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30445841/",
+  "metadata": {
+   "pmid": "30445841",
+   "journal": "Clinical trials (London, England)",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:11380832",
+  "source": "pubmed",
+  "title": "Add-on angiotensin receptor blockade with maximized ACE inhibition.",
+  "text": "BACKGROUND: Prolonged angiotensin-converting enzyme (ACE) inhibitor therapy leads to angiotensin I (Ang I) accumulation, which may \"escape\" ACE inhibition, generate Ang II, stimulate the Ang II subtype 1 (AT1) receptor, and exert deleterious renal effects in patients with chronic renal diseases. We tested the hypothesis that losartan therapy added to a background of chronic (>3 months) maximal ACE inhibitor therapy (lisinopril 40 mg q.d.) will result in additional Ang II antagonism in patients with proteinuric chronic renal failure with hypertension. METHODS: Sixteen patients with proteinuric moderately advanced chronic renal failure completed a two-period, crossover, randomized controlled trial. Each period was one month with a two-week washout between periods. In one period, patients received lisinopril 40 mg q.d. along with other antihypertensive therapy, and in the other, losartan 50 mg q.d. was added to the previously mentioned regimen. Hemodynamic measurements included ambulatory blood pressure monitoring (ABP; Spacelabs 90207), glomerular filtration rate (GFR) with iothalamate clearances and cardiac outputs by acetylene helium rebreathing technique. Supine plasma renin activity and plasma aldosterone and 24-hour urine protein were measured in all patients. RESULTS: Twelve patients had diabetic nephropathy, and four had chronic glomerulonephritis. The mean age (+/- SD) was 53 +/- 9 years. The body mass index was 38 +/- 5.7 kg/m(2), and all except two patients were males. Seated cuff blood pressure was 156 +/- 18/88 +/- 12 mm Hg. The pulse rate was 77 +/- 11 per min, and the cardiac index was 2.9 +/- 0.5 L/min/m(2). Mean log 24-hour protein excretion/g creatinine or overall ABPs did not change. Mean placebo subtracted, losartan-attributable change in protein excretion was +1% (95% CI, -20% to 28%, P = 0.89). Similarly, the change in systolic ambulatory blood pressure (ABP) was 4.6 mm Hg (-5.7 to 14.9, P = 0.95), and diastolic ABP was 1.5 mm Hg (-4.5 to 7.6, P = 0.59). No change was seen in cardiac output. However, there was a mean 14% increase (95% CI, 3 to 26%, P = 0.017) in GFR attributable to losartan therapy. A concomitant fall in plasma renin activity ",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11380832/",
+  "metadata": {
+   "pmid": "11380832",
+   "journal": "Kidney international",
+   "year": "2001"
+  }
+ },
+ {
+  "id": "pubmed:21030879",
+  "source": "pubmed",
+  "title": "Effective antihypertensive strategies for high-risk patients with diabetic nephropathy.",
+  "text": "AIM: Clinical guidelines recommend blood pressure (BP) lowering and renin-angiotensin-aldosterone system inhibition to slow kidney disease progression in patients with diabetic nephropathy. This study's purpose was to determine whether an antihypertensive regimen including a maximally dosed angiotensin-converting enzyme inhibitor could safely achieve target BP in indigent, predominantly minority patients with this disease. METHODS: We studied 81 hypertensive adults (52% Hispanic and 31% African American) with nephropathy attributed to type 1 or 2 diabetes during the run-in period of a randomized controlled trial. The subjects received lisinopril titrated to 80 mg daily and additional antihypertensives to target a systolic BP (SBP) lower than 130 mm Hg. Blood pressure and serum potassium level were measured weekly, and a 4-gram sodium diet was prescribed. The primary outcome variable was SBP change from screening to randomization. Success in achieving SBP goal, change in urine albumin-creatinine ratio, hyperkalemia (serum potassium \u22655.5 mmol/L) and hypotension (SBP < 100 mm Hg) were also analyzed. RESULTS: The median SBP decreased from 144 to 133 mm Hg (median change, -9.6%.) Fifty-eight (71%) achieved goal SBP during run-in. The median UACR decreased from 206.8 to 112.7 mg/mmol (median change, -42.7%). The UACR reduction correlated with SBP reduction. Seventeen subjects experienced hyperkalemia responsive to dietary/medical management. Two subjects experienced hypotension responsive to medication adjustments. CONCLUSION: A regimen using a maximally dosed angiotensin-converting enzyme inhibitor is safe and effective for achieving BP goal in high-risk, predominantly minority patients with diabetic nephropathy. Implementing this regimen necessitates close monitoring of serum potassium level.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21030879/",
+  "metadata": {
+   "pmid": "21030879",
+   "journal": "Journal of investigative medicine : the official publication of the American Federation for Clinical Research",
+   "year": "2010"
+  }
+ },
+ {
+  "id": "pubmed:30131930",
+  "source": "pubmed",
+  "title": "Thyrotoxic Periodic Paralysis and Cardiomyopathy in a Patient with Graves' Disease.",
+  "text": "Thyrotoxic periodic paralysis (TPP) and cardiomyopathy are two established complications of thyrotoxicosis. Emergent management is essential as TPP and cardiac events secondary to thyrotoxic cardiomyopathy can be fatal. We report a unique case of a patient with Graves' disease presenting with symptoms secondary to both these complications. A 34-year-old Hispanic male, diagnosed with Graves' disease, non-compliant with his medications, presented to the emergency room (ER) with complaints of generalized weakness, palpitations, chest pain and multiple episodes of nausea and vomiting for one day. On presentation, the patient was tachycardiac, had a systolic flow murmur and decreased motor strength in all extremities. Blood work showed a potassium of 1.8 millimoles per liter, cardiac troponin of 0.04 nanograms per milliliter and a thyroid panel consistent with hyperthyroidism. Electrocardiogram showed atrial flutter. In the ER, Propranolol, Propylthiouracil and Hydrocortisone were administered to prevent thyroid storm. Potassium was repleted, and the patient developed rebound hyperkalemia. He was given calcium gluconate, insulin, sodium polystyrene and admitted to the medical intensive care unit\u00a0(MICU) for further management. Echocardiogram revealed severely decreased left ventricular systolic function and an ejection fraction of 26-30%. He was diagnosed with cardiomyopathy secondary to thyrotoxicosis. He was stabilized with Methimazole, Propranolol, Lisinopril and discharged on day nine with these medications and an outpatient follow-up appointment. Thyrotoxicosis can be life-threatening. This case shows a unique instance where a Hispanic patient presented with two complications of this phenomena. The pathogenesis of TPP involves increased responsiveness of the beta-adrenergic receptors, which leads to increased activity of the Sodium/Potassium (Na+/K+) ATPase pump and a transcellular shift of potassium into cells. The condition can resolve acutely with the administration of potassium. It is important to monitor the rate of potassium replacement as rebound hyperkalemia can occur, as this case demonstrates. Propranolol is an integral part of treatment as it is a beta",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30131930/",
+  "metadata": {
+   "pmid": "30131930",
+   "journal": "Cureus",
+   "year": "2018"
+  }
+ },
+ {
+  "id": "pubmed:2175149",
+  "source": "pubmed",
+  "title": "Additive antiproteinuric effect of the NSAID indomethacin and the ACE inhibitor lisinopril.",
+  "text": "Both angiotensin-converting enzyme (ACE) inhibitors like lisinopril and nonsteroidal anti-inflammatory drugs (NSAIDs) like indomethacin have been shown to lower urinary protein excretion in renal disease. If this effect is caused by different mechanisms of action, the combination of these agents could have an additive antiproteinuric effect. We studied the effects of lisinopril and indomethacin separately and in combination in 10 patients with the nephrotic syndrome. Proteinuria was lowered from 10.5 +/- 1.8 g/24 h in the control period to 4.5 +/- 1.1 g/24 h on indomethacin, 4.3 +/- 1.0 g/24 h on lisinopril and to 2.4 +/- 0.8 g/24 h on the combination. Glomerular filtration rate (GFR) fell on either monotherapy, but particularly on the combination of drugs. The renal hemodynamic changes suggested a preglomerular vasoconstriction by indomethacin and a postglomerular vasodilation by lisinopril. Severe hyperkalemia occurred in 3 patients on the combination therapy. We conclude that the combination of indomethacin and lisinopril has an additive antiproteinuric effect. This, as well as the more pronounced fall in GFR on the combination, may suggest that both drugs lower proteinuria by decreasing intraglomerular capillary pressure but via different mechanisms. Combining these drugs may be useful in the symptomatic treatment of nephrotic syndrome, but renal function and serum potassium should be monitored carefully.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2175149/",
+  "metadata": {
+   "pmid": "2175149",
+   "journal": "American journal of nephrology",
+   "year": "1990"
+  }
+ },
+ {
+  "id": "pubmed:24782897",
+  "source": "pubmed",
+  "title": "Acute ascending muscle weakness secondary to medication-induced hyperkalemia.",
+  "text": "Secondary hyperkalemic paralysis is an uncommon but potentially life-threatening consequence of drug-induced disease. We report a case of a 53-year-old female with history of chronic kidney disease presenting to the emergency department with a one-day history of upper and lower extremity weakness and paresthesias. Serum potassium concentration on admission was greater than 8\u2009mEq/L, and serum creatinine was elevated above baseline. Electrocardiogram showed first-degree atrioventricular block with peaked T waves. The patient reported compliance with daily lisinopril 10\u2009mg, spironolactone 25\u2009mg, and 40\u2009mEq twice daily of potassium chloride. Symptoms and electrocardiogram returned to baseline within 24 hours of presentation and serum potassium returned to 4.2\u2009mEq/L at approximately 36 hours without the need for dialysis. This case emphasizes the importance of including such a condition in the differential diagnosis of patients with ascending paralysis and the importance of close monitoring of patients placed on potassium-elevating agents.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24782897/",
+  "metadata": {
+   "pmid": "24782897",
+   "journal": "Case reports in medicine",
+   "year": "2014"
+  }
+ },
+ {
+  "id": "pubmed:40705547",
+  "source": "pubmed",
+  "title": "A Correlation Analysis of Early Sepsis Recognition and Patient Prognosis: A Single-Center Retrospective Study.",
+  "text": "Aims/Background Sepsis is a critical medical emergency with a significantly high mortality rate. This study aims to investigate the relationship between changes in early indicators and prognosis, exploring the link between early sepsis recognition and patient outcomes. Methods This retrospective analysis included clinical data from 183 sepsis patients admitted to the hospital between July 2021 and November 2024. Based on the recognition time, patients were divided into an early recognition group (within 6 hours after admission, n = 136) and a delayed recognition group (6 hours after admission, n = 47). The baseline characteristics, early recognition indicators, therapeutic measures, and prognostic outcomes were collected, and the relationship between these variables was analyzed using the logistic regression analysis. Results There were no significant differences between the early and delayed recognition groups regarding age, gender, immunity status, and the distribution of common underlying conditions (p > 0.05). However, the sequential organ failure assessment (SOFA) scores were significantly higher in the delayed recognition group compared to the early recognition group (p < 0.05). The two groups showed significant differences in key indicators such as body temperature, heart rate, respiratory rate, white blood cell count (WBC), C-reactive protein (CRP), neutrophil ratio, procalcitonin (PCT), lactate, platelet count, and D-dimer levels (p < 0.05). The early recognition group received anti-infective treatment timely, had reasonable fluid resuscitation, a lower proportion of vasoactive drug usage, and reduced mechanical ventilation use (p < 0.05). The early recognition group had a shorter duration of hospitalization, good recovery of organ function at discharge, and significantly lower mortality and complication rates than the delayed recognition group (p < 0.05). Logistic regression analysis revealed that heart rate, respiratory rate, CRP, PCT, neutrophil ratio, lactate, D-dimer, and SOFA score \u22658 points were independent risk factors affecting prognosis (p < 0.05). Conclusion Early sepsis recognition, followed by prompt therapeutic measures, significantly impr",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40705547/",
+  "metadata": {
+   "pmid": "40705547",
+   "journal": "British journal of hospital medicine (London, England : 2005)",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:37236495",
+  "source": "pubmed",
+  "title": "Society for Maternal-Fetal Medicine Consult Series #67: Maternal sepsis.",
+  "text": "Maternal sepsis is a signi\ufb01cant cause of maternal morbidity and mortality, and is a potentially preventable cause of maternal death. This Consult aims to summarize what is known about sepsis and provide guidance for the management of sepsis during pregnancy and the postpartum period. Most studies cited are from the nonpregnant population, but where available, pregnancy data are included. The following are the Society for Maternal-Fetal Medicine recommendations: (1) we recommend that clinicians consider the diagnosis of sepsis in pregnant or postpartum patients with otherwise unexplained end-organ damage in the presence of a suspected or confirmed infectious process, regardless of the presence of fever (GRADE 1C); (2) we recommend that sepsis and septic shock in pregnancy be considered medical emergencies and that treatment and resuscitation begin immediately (Best Practice); (3) we recommend that hospitals and health systems use a performance improvement program for sepsis in pregnancy with sepsis screening tools and metrics (GRADE 1B); (4) we recommend that institutions develop their own procedures and protocols for the detection of maternal sepsis, avoiding the use of a single screening tool alone (GRADE 1B); (5) we recommend obtaining tests to evaluate for infectious and noninfectious causes of life-threatening organ dysfunction in pregnant and postpartum patients with possible sepsis (Best Practice); (6) we recommend that an evaluation for infectious causes in pregnant or postpartum patients in whom sepsis is suspected or identified includes appropriate microbiologic cultures, including blood, before starting antimicrobial therapy, as long as there are no substantial delays in timely administration of antibiotics (Best Practice); (7) we recommend obtaining a serum lactate level in pregnant or postpartum patients in whom sepsis is suspected or identified (GRADE 1B); (8) in pregnant or postpartum patients with septic shock or a high likelihood of sepsis, we recommend administration of empiric broad-spectrum antimicrobial therapy, ideally within 1 hour of recognition (GRADE 1C); (9) after a diagnosis of sepsis in pregnancy is made, we recommend rapid identifica",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37236495/",
+  "metadata": {
+   "pmid": "37236495",
+   "journal": "American journal of obstetrics and gynecology",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:31763206",
+  "source": "pubmed",
+  "title": "Sepsis Care Pathway 2019.",
+  "text": "Background: Sepsis, a medical emergency and life-threatening disorder, results from abnormal host response to infection that leads to acute organ dysfunction1. Sepsis is a major killer across all ages and countries and remains the most common cause of admission and death in the Intensive Care Unit (ICU)2. The true incidence remains elusive and estimates of the global burden of sepsis remain a wild guess. One study suggested over 19 million cases and 5 million sepsis-related deaths annually3. Addressing the challenge, the World Health Assembly of the World Health Organisation (WHO) passed a resolution on better prevention, diagnosis, and management of sepsis4. Current state of sepsis guidelines: Despite thousands of articles and hundreds of trials, sepsis remains a major killer. The cornerstones of sepsis care remain early recognition, adoption of a systematic evidence-based bundle of care, and timely escalation to higher level of care. The bundle approach has been advocated since 2004 but underwent major modifications in subsequent years with more emphasis on the time-critical nature of sepsis and need to restore physiological variables within one hour of recognition. A shift from a three and six-hour bundle to one-hour bundle has been recommended5. This single hour approach has been faced with an outcry and been challenged6-8. One size never fits all: Over several decades, the individual components of the sepsis bundle have not changed. Encountering a patient with suspected sepsis, one should measure lactate, obtain blood cultures, swiftly administer broad spectrum antimicrobials and fluids, and infuse vasopressors. A critical question arises: should we do this for all patients? Sepsis is not septic shock and guidelines did not make distinctive recommendations for each. Septic patients will present differently with some having more subtle signs and symptoms. Phenotypically, we do not know which patient with infection will develop a dysregulated host response and will succumb to sepsis and/or shock6-8. The existing bundle lacks high quality evidence to support its recommendations and a blanket implementation for all patients with 'suspected' sepsis could be harm",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31763206/",
+  "metadata": {
+   "pmid": "31763206",
+   "journal": "Qatar medical journal",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:30366742",
+  "source": "pubmed",
+  "title": "Early recognition of sepsis through emergency medical services pre-hospital screening.",
+  "text": "BACKGROUND: The Surviving Sepsis Campaign implemented a 3-hour bundle including blood cultures, lactate, intravenous fluids, and antibiotics to improve mortality in sepsis. Though difficult to achieve, bundle compliance is associated with decreased hospital mortality. We predict that the implementation of an Emergency Medical Services (EMS) sepsis screening tool will improve 3-hour bundle compliance. OBJECTIVES: To determine if pre-hospital sepsis screening improves 3-hour bundle compliance. METHODS: Prospective implementation of an EMS sepsis screening tool (June 2016-November 2016) was compared to a historical control (August 2015-March 2016). The protocol was facilitated via communication between nurses and EMS personnel. The primary outcome was 3-hour bundle compliance. Secondary outcomes included time to individual bundle components. RESULTS: Of 135 patients screened, 20 were positive and included in the study, and subsequently compared to 43 control patients. Baseline demographics were similar, except median Sequential Organ Failure Assessment (SOFA) score was higher for the pre-EMS tool group (5 [interquartile range (IQR) 2-8] vs. 2 [IQR 1-4], p\u202f<\u202f0.01). Three-hour bundle compliance was significantly higher in the EMS tool group (80% vs. 44.2%, p\u202f<\u202f0.01). The pre-EMS tool group had lower median time to lactate (15 [IQR 0-35] vs. 46\u202fmin [IQR 34-57], p\u202f<\u202f0.001), 30\u202fmL/kg IV fluids (6.5 [IQR 0-38] vs. 46\u202fmin [IQR 27.5-72], p\u202f<\u202f0.001), and, although not significant, antibiotics (63.5 [IQR 44-92] vs. 72\u202fmin [IQR 59.5-112], p\u202f=\u202f0.26). CONCLUSION: Implementation of an EMS sepsis screening tool resulted in improved 3-hour bundle compliance compared to retrospective control.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30366742/",
+  "metadata": {
+   "pmid": "30366742",
+   "journal": "The American journal of emergency medicine",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:27067934",
+  "source": "pubmed",
+  "title": "Early Recognition and Management of Maternal Sepsis.",
+  "text": "Although septic shock is rare in pregnancy, it is an important contributor to maternal mortality. A woman in the perinatal period can appear deceptively well before rapidly deteriorating to septic shock. We evaluated compliance with early goal-directed therapy before, during, and after the implementation of a standardized physician order set and interprofessional education. A retrospective study included 97 women with positive screening results for sepsis from April 2014 to January 2015. When comparing preintervention and postintervention results in women with sepsis, statistical significance was achieved for blood lactate level testing (p = .029), administering a broad-spectrum antibiotic (p = .006), repeat lactate level testing (p = .034), and administering a broad-spectrum antibiotic in women with severe sepsis and septic shock (p = .010). Education and a sepsis protocol using a multidisciplinary approach improves compliance with sepsis bundles, which are a group of interventions that, when used together, are intended to improve health outcomes.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27067934/",
+  "metadata": {
+   "pmid": "27067934",
+   "journal": "Nursing for women's health",
+   "year": "2016"
+  }
+ },
+ {
+  "id": "pubmed:30589710",
+  "source": "pubmed",
+  "title": "Early, Nurse-Directed Sepsis Care.",
+  "text": "UNLABELLED: : Background: Sepsis is one of the leading causes of hospital mortality and readmission. For the past 20 years, sepsis research has focused on best practices for treating patients with the most severe manifestations of sepsis, while the treatment of patients outside of critical care or ED settings, who have early or less severe signs and symptoms of sepsis, have received little attention. OBJECTIVE: The goal of this quality improvement (QI) initiative was to promote early recognition and treatment of sepsis through the establishment of a multidisciplinary, executive-led sepsis guiding team that leveraged nursing skills and expertise. METHODS: To meet this objective, we decided to speed the initiation of sepsis treatment at our medical center, going beyond the Surviving Sepsis Campaign guidelines in place at the time and setting as targets the identification and treatment within one hour of all inpatients and ED patients with suspected sepsis, regardless of their illness severity or care unit. Our early intervention strategy incorporated a nurse-directed ED Code Sepsis, based on the characterization of sepsis as a systemic inflammatory response syndrome-a criterion widely used at the start of this QI initiative-and an inpatient Power Hour, which authorized nurses to initiate order sets independently for lactate levels, blood cultures, and fluid boluses when they suspected sepsis. The order sets both improved bundle adherence and signaled the pharmacy to expedite antibiotic preparation and delivery. To gauge the effects of our initiative, we conducted a retrospective, interrupted time-series cohort evaluation, using the in-hospital sepsis-related mortality rate as the primary outcome, and considered as process metrics the initiation of ED Code Sepsis and the inpatient Power Hour, order set use, bundle adherence, and sepsis-related rapid response team (RRT) calls. RESULTS: Over the course of the seven-year pre- to postintervention evaluation period, ED sepsis bundle adherence increased from 40.5% to 73.7% (P < 0.001), with a mean triage to antibiotic time of 80 minutes. Sepsis-related RRT calls decreased from 2.2% to 0.85% (P < 0.001). And the in-hospit",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30589710/",
+  "metadata": {
+   "pmid": "30589710",
+   "journal": "The American journal of nursing",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:39622601",
+  "source": "pubmed",
+  "title": "Early management of adult sepsis and septic shock: Korean clinical practice guidelines.",
+  "text": "BACKGROUND: Despite recent advances and global improvements in sepsis recognition and supportive care, mortality rates remain high, and adherence to sepsis bundle components in Korea is low. To address this, the Korean Sepsis Alliance, affiliated with the Korean Society of Critical Care Medicine, developed the first sepsis treatment guidelines for Korea based on a comprehensive systematic review and meta-analysis. METHODS: A de novo method was used to develop the guidelines. Methodologies included determining key questions, conducting a literature search and selection, assessing the risk of bias, synthesizing evidence, and developing recommendations. The certainty of evidence and the strength of recommendations were determined using the Grading of Recommendations, Assessment, Development, and Evaluations approach. Draft recommendations underwent internal and external review processes and public hearings. The development of these guidelines was supported by a research grant from the Korean Disease Control and Prevention Agency. RESULTS: In these guidelines, we focused on early treatments for adult patients with sepsis and septic shock. Through the guideline development process, 12 key questions and their respective recommendations were formulated. These include lactate measurement, fluid therapies, target blood pressure, antibiotic administration, use of vasopressors and dobutamine, extracorporeal membrane oxygenation, and echocardiography. CONCLUSIONS: These guidelines aim to support medical professionals in making appropriate decisions about treating adult sepsis and septic shock. We hope these guidelines will increase awareness of sepsis and reduce its mortality rate.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39622601/",
+  "metadata": {
+   "pmid": "39622601",
+   "journal": "Acute and critical care",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:38508836",
+  "source": "pubmed",
+  "title": "Secondary stroke prevention in people with atrial fibrillation: treatments and trials.",
+  "text": "Atrial fibrillation is one of the most common cardiac arrhythmias and is a major cause of ischaemic stroke. Recent findings indicate the importance of atrial fibrillation burden (device-detected, subclinical, or paroxysmal and persistent or permanent) and whether atrial fibrillation was known before stroke onset or diagnosed after stroke for the risk of recurrence. Secondary prevention in patients with atrial fibrillation and stroke aims to reduce the risk of recurrent ischaemic stroke. Findings from randomised controlled trials assessing the optimal timing to introduce direct oral anticoagulant therapy after a stroke show that early start (ie, within 48 h for minor to moderate strokes and within 4-5 days for large strokes) seems safe and could reduce the risk of early recurrence. Other promising developments regarding early rhythm control, left atrial appendage occlusion, and novel factor XI inhibitor oral anticoagulants suggest that these therapies have the potential to further reduce the risk of stroke. Secondary prevention strategies in patients with atrial fibrillation who have a stroke despite oral anticoagulation therapy is an unmet medical need. Research advances suggest a heterogeneous spectrum of causes, and ongoing trials are investigating new approaches for secondary prevention in this vulnerable patient group. In patients with atrial fibrillation and a history of intracerebral haemorrhage, the latest data from randomised controlled trials on stroke prevention shows that oral anticoagulation reduces the risk of ischaemic stroke but more data are needed to define the safety profile.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38508836/",
+  "metadata": {
+   "pmid": "38508836",
+   "journal": "The Lancet. Neurology",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:36537565",
+  "source": "pubmed",
+  "title": "Atrial fibrillation and stroke.",
+  "text": "INTRODUCTION: Stroke is one of the leading causes of mortality and morbidity globally. Atrial fibrillation (AF) is the most common sustained cardiac arrhythmia. It is set to reach epidemic proportions. AF is associated with a five-fold increase in risk of stroke. Strokes caused by AF more often are fatal or result in severe disability. Even though the incidence of stroke has been significantly reduced by oral anticoagulation, AF is thought to account for a significant proportion of cryptogenic strokes where no etiology is identified. AREAS COVERED: This article reviews the literature related to AF and stroke, pathophysiological insights, diagnosis of AF in stroke patients, and its management (Graphical Abstract). EXPERT OPINION: The pathophysiology of thrombogenesis that links AF and stroke is not well understood and is an area of active research to identify new therapeutic targets to prevent AF and stroke. As the nature of AF and stroke is multifaceted, an integrated care approach to managing AF and stroke is increasingly essential.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36537565/",
+  "metadata": {
+   "pmid": "36537565",
+   "journal": "Expert review of cardiovascular therapy",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:39680399",
+  "source": "pubmed",
+  "title": "Atrial Fibrillation: A Review.",
+  "text": "IMPORTANCE: In the US, approximately 10.55 million adults have atrial fibrillation (AF). AF is associated with significantly increased risk of stroke, heart failure, myocardial infarction, dementia, chronic kidney disease, and mortality. OBSERVATIONS: Symptoms of AF include palpitations, dyspnea, chest pain, presyncope, exertional intolerance, and fatigue, although approximately 10% to 40% of people with AF are asymptomatic. AF can be detected incidentally during clinical encounters, with wearable devices, or through interrogation of cardiac implanted electronic devices. In patients presenting with ischemic stroke without diagnosed AF, an implantable loop recorder (ie, subcutaneous telemetry device) can evaluate patients for intermittent AF. The 2023 American College of Cardiology (ACC)/American Heart Association (AHA)/American College of Clinical Pharmacy (ACCP)/Heart Rhythm Society (HRS) Guideline writing group proposed 4 stages of AF evolution: stage 1, at risk, defined as patients with AF-associated risk factors (eg, obesity, hypertension); stage 2, pre-AF, signs of atrial pathology on electrocardiogram or imaging without AF; stage 3, the presence of paroxysmal (recurrent AF episodes lasting \u22647 days) or persistent (continuous AF episode lasting >7 days) AF subtypes; and stage 4, permanent AF. Lifestyle and risk factor modification, including weight loss and exercise, to prevent AF onset, recurrence, and complications are recommended for all stages. In patients with estimated risk of stroke and thromboembolic events of 2% or greater per year, anticoagulation with a vitamin K antagonist or direct oral anticoagulant reduces stroke risk by 60% to 80% compared with placebo. In most patients, a direct oral anticoagulant, such as apixaban, rivaroxaban, or edoxaban, is recommended over warfarin because of lower bleeding risks. Compared with anticoagulation, aspirin is associated with poorer efficacy and is not recommended for stroke prevention. Early rhythm control with antiarrhythmic drugs or catheter ablation to restore and maintain sinus rhythm is recommended by the 2023 ACC/AHA/ACCP/HRS Guideline for some patients with AF. Catheter ablation is first-line therapy",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39680399/",
+  "metadata": {
+   "pmid": "39680399",
+   "journal": "JAMA",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:37536787",
+  "source": "pubmed",
+  "title": "Anticoagulation for Stroke Prevention in Atrial Fibrillation.",
+  "text": "Cardioembolic stroke from atrial fibrillation causes substantial death and disability in the United States. Treatment with oral anticoagulants provides safe and effective stroke prevention for high-risk patients. This article reviews strategies for the use of anticoagulation and highlights the nurse's role in patient education.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37536787/",
+  "metadata": {
+   "pmid": "37536787",
+   "journal": "The Nursing clinics of North America",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:36136225",
+  "source": "pubmed",
+  "title": "Stroke Prevention in Atrial Fibrillation.",
+  "text": "PURPOSE OF REVIEW: Atrial fibrillation is associated with a significant increase in stroke and systemic embolism. This review explores the areas of stroke prevention. RECENT FINDINGS: In the last decade, NOAC has overtaken warfarin as the anticoagulant of choice for stroke prevention in AF. For patients unable to take anticoagulation, LAA closure has proven to be a valid option. The use of digital devices has led to widespread consumer-directed AF screening. It remains to be determined if all device detect AF pose the same amount of risk as recent studies have shown that short and infrequent episodes of AF may not benefit from anticoagulation. Stroke prevention is paramount in the management of AF. In this review we describe the risk factors contributing to stroke, recent advances in antithrombotic therapies, and the increasing role of digital health in guiding AF detection and stroke prevention.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36136225/",
+  "metadata": {
+   "pmid": "36136225",
+   "journal": "Current cardiology reports",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:28081965",
+  "source": "pubmed",
+  "title": "2017 ACC Expert Consensus Decision\u00a0Pathway for Periprocedural Management of Anticoagulation in Patients With Nonvalvular Atrial\u00a0Fibrillation: A Report of the American College of Cardiology Clinical Expert Consensus Document Task Force.",
+  "text": "Periprocedural management of anticoagulation is a common clinical conundrum that involves a multidisciplinary team, cuts across many specialties, and varies greatly between institutions in the way it is practiced. Nowhere is this more evident than in the management of patients with nonvalvular atrial fibrillation. Although they have been found to improve patient outcomes, standardized evidence-based protocols are infrequently in place. The frequency of anticoagulant interruption in preparation for a procedure is high, with an estimated 250,000 patients undergoing temporary interruption annually in North America alone. Knowledge about risk of bleeding and short-term thrombotic risk resides in many specialties, further complicating the issue. Our goal in creating this pathway is to help guide clinicians in the complex decision making in this area. In this document, we aim to: 1) validate the appropriateness of the decision to chronically anticoagulate; 2) guide clinicians in the decision of whether to interrupt anticoagulation; 3) provide direction on how to interrupt anticoagulation with specific guidance for vitamin K antagonists and direct-acting oral anticoagulants; 4) evaluate whether to bridge with a parenteral agent periprocedurally; 5) offer advice on how to bridge; and 6) outline the process of restarting anticoagulation post-procedure.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28081965/",
+  "metadata": {
+   "pmid": "28081965",
+   "journal": "Journal of the American College of Cardiology",
+   "year": "2017"
+  }
+ },
+ {
+  "id": "pubmed:33022393",
+  "source": "pubmed",
+  "title": "Anticoagulation for stroke prevention in patients with hypertrophic cardiomyopathy and atrial fibrillation: A review.",
+  "text": "Atrial fibrillation is the most common arrhythmia in patients with hypertrophic cardiomyopathy, with a prevalence of 23% and incidence of 3.1%. The risk of thromboembolism is high in patients with hypertrophic cardiomyopathy regardless of CHADS2-VASc score. This review includes 5 observational studies that focused on prevention of thromboembolism in patients with hypertrophic cardiomyopathy and atrial fibrillation. The studies evaluated and compared outcomes between patients receiving either warfarin or direct oral anticoagulants. Data showed that direct oral anticoagulants are effective and safe in this patient population and may have a benefit over warfarin for thromboprophylaxis in patients with hypertrophic cardiomyopathy and atrial fibrillation. Because of the high risk of thromboembolism, lifelong anticoagulation with warfarin is recommended to prevent thromboembolism in patients with atrial fibrillation and hypertrophic cardiomyopathy. The available observational data reviewed suggest that direct oral anticoagulants may be safe and effective in this patient population. However, adequately powered randomized controlled trials are needed to confirm their efficacy and safety.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33022393/",
+  "metadata": {
+   "pmid": "33022393",
+   "journal": "Heart rhythm",
+   "year": "2021"
+  }
+ },
+ {
+  "id": "pubmed:35396339",
+  "source": "pubmed",
+  "title": "Aetiology, secondary prevention strategies and outcomes of ischaemic stroke despite oral anticoagulant therapy in patients with atrial fibrillation.",
+  "text": "OBJECTIVE: To investigate the aetiology, subsequent preventive strategies and outcomes of stroke despite anticoagulation in patients with atrial fibrillation (AF). METHODS: We analysed consecutive patients with AF with an index imaging-proven ischaemic stroke despite vitamin K-antagonist (VKA) or direct oral anticoagulant (DOAC) treatment across 11 stroke centres. We classified stroke aetiology as: (i) competing stroke mechanism other than AF-related cardioembolism; (ii) insufficient anticoagulation (non-adherence or low anticoagulant activity measured with drug-specific assays); or, (iii) AF-related cardioembolism despite sufficient anticoagulation. We investigated subsequent preventive strategies with regard to the primary (composite of recurrent ischaemic stroke, intracranial haemorrhage, death) and secondary endpoint (recurrent ischaemic stroke) within 3 months after index stroke. RESULTS: Among 2946 patients (median age 81\u2009years; 48% women; 43% VKA, 57% DOAC), stroke aetiology was competing mechanism in 713 patients (24%), insufficient anticoagulation in 934 (32%) and cardioembolism despite sufficient anticoagulation in 1299 (44%). We found high rates of the primary (27% of patients; completeness 91.6%) and secondary endpoint (4.6%; completeness 88.5%). Only DOAC (vs VKA) treatment after index stroke showed lower odds for both endpoints (primary: adjusted OR (aOR) (95%\u2009CI) 0.49 (0.32 to 0.73); secondary: 0.44 (0.24 to 0.80)), but not switching between different DOAC types. Adding antiplatelets showed higher odds for both endpoints (primary: aOR (95%\u2009CI) 1.99 (1.25 to 3.15); secondary: 2.66 (1.40 to 5.04)). Only few patients (1%) received left atrial appendage occlusion as additional preventive strategy. CONCLUSIONS: Stroke despite anticoagulation comprises heterogeneous aetiologies and cardioembolism despite sufficient anticoagulation is most common. While DOAC were associated with better outcomes than VKA, adding antiplatelets was linked to worse outcomes in these high-risk patients. Our findings indicate that individualised and novel preventive strategies beyond the currently available anticoagulants are needed. TRIAL REGISTRATION NUMBER: ISRCTN48292829.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35396339/",
+  "metadata": {
+   "pmid": "35396339",
+   "journal": "Journal of neurology, neurosurgery, and psychiatry",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:37852657",
+  "source": "pubmed",
+  "title": "How inhaled corticosteroids target inflammation in COPD.",
+  "text": "Inhaled corticosteroids (ICS) are the most commonly used anti-inflammatory drugs for the treatment of COPD. COPD has been previously described as a \"corticosteroid-resistant\" condition, but current clinical trial evidence shows that selected COPD patients, namely those with increased exacerbation risk plus higher blood eosinophil count (BEC), can benefit from ICS treatment. This review describes the components of inflammation modulated by ICS in COPD and the reasons for the variation in response to ICS between individuals. There are corticosteroid-insensitive inflammatory pathways in COPD, such as bacteria-induced macrophage interleukin-8 production and resultant neutrophil recruitment, but also corticosteroid-sensitive pathways including the reduction of type 2 markers and mast cell numbers. The review also describes the mechanisms whereby ICS can skew the lung microbiome, with reduced diversity and increased relative abundance, towards an excess of proteobacteria. BEC is a biomarker used to enable the selective use of ICS in COPD, but the clinical outcome in an individual is decided by a complex interacting network involving the microbiome and airway inflammation.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37852657/",
+  "metadata": {
+   "pmid": "37852657",
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:17765528",
+  "source": "pubmed",
+  "title": "COPD exacerbations: defining their cause and prevention.",
+  "text": "Exacerbations of chronic obstructive pulmonary disease (COPD) are episodes of worsening of symptoms, leading to substantial morbidity and mortality. COPD exacerbations are associated with increased airway and systemic inflammation and physiological changes, especially the development of hyperinflation. They are triggered mainly by respiratory viruses and bacteria, which infect the lower airway and increase airway inflammation. Some patients are particularly susceptible to exacerbations, and show worse health status and faster disease progression than those who have infrequent exacerbations. Several pharmacological interventions are effective for the reduction of exacerbation frequency and severity in COPD such as inhaled steroids, long-acting bronchodilators, and their combinations. Non-pharmacological therapies such as pulmonary rehabilitation, self-management, and home ventilatory support are becoming increasingly important, but still need to be studied in controlled trials. The future of exacerbation prevention is in assessment of optimum combinations of pharmacological and non-pharmacological therapies that will result in improvement of health status, and reduction of hospital admission and mortality associated with COPD.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17765528/",
+  "metadata": {
+   "pmid": "17765528",
+   "journal": "Lancet (London, England)",
+   "year": "2007"
+  }
+ },
+ {
+  "id": "pubmed:27189863",
+  "source": "pubmed",
+  "title": "Chronic obstructive pulmonary disease.",
+  "text": "Chronic obstructive pulmonary disease (COPD) is a common disease with high global morbidity and mortality. COPD is characterized by poorly reversible airway obstruction, which is confirmed by spirometry, and includes obstruction of the small airways (chronic obstructive bronchiolitis) and emphysema, which lead to air trapping and shortness of breath in response to physical exertion. The most common risk factor for the development of COPD is cigarette smoking, but other environmental factors, such as exposure to indoor air pollutants - especially in developing countries - might influence COPD risk. Not all smokers develop COPD and the reasons for disease susceptibility in these individuals have not been fully elucidated. Although the mechanisms underlying COPD remain poorly understood, the disease is associated with chronic inflammation that is usually corticosteroid resistant. In addition, COPD involves accelerated ageing of the lungs and an abnormal repair mechanism that might be driven by oxidative stress. Acute exacerbations, which are mainly triggered by viral or bacterial infections, are important as they are linked to a poor prognosis. The mainstay of the management of stable disease is the use of inhaled long-acting bronchodilators, whereas corticosteroids are beneficial primarily in patients who have coexisting features of asthma, such as eosinophilic inflammation and more reversibility of airway obstruction. Apart from smoking cessation, no treatments reduce disease progression. More research is needed to better understand disease mechanisms and to develop new treatments that reduce disease activity and progression.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27189863/",
+  "metadata": {
+   "pmid": "27189863",
+   "journal": "Nature reviews. Disease primers",
+   "year": "2015"
+  }
+ },
+ {
+  "id": "pubmed:20843247",
+  "source": "pubmed",
+  "title": "Susceptibility to exacerbation in chronic obstructive pulmonary disease.",
+  "text": "BACKGROUND: Although we know that exacerbations are key events in chronic obstructive pulmonary disease (COPD), our understanding of their frequency, determinants, and effects is incomplete. In a large observational cohort, we tested the hypothesis that there is a frequent-exacerbation phenotype of COPD that is independent of disease severity. METHODS: We analyzed the frequency and associations of exacerbation in 2138 patients enrolled in the Evaluation of COPD Longitudinally to Identify Predictive Surrogate Endpoints (ECLIPSE) study. Exacerbations were defined as events that led a care provider to prescribe antibiotics or corticosteroids (or both) or that led to hospitalization (severe exacerbations). Exacerbation frequency was observed over a period of 3 years. RESULTS: Exacerbations became more frequent (and more severe) as the severity of COPD increased; exacerbation rates in the first year of follow-up were 0.85 per person for patients with stage 2 COPD (with stage defined in accordance with Global Initiative for Chronic Obstructive Lung Disease [GOLD] stages), 1.34 for patients with stage 3, and 2.00 for patients with stage 4. Overall, 22% of patients with stage 2 disease, 33% with stage 3, and 47% with stage 4 had frequent exacerbations (two or more in the first year of follow-up). The single best predictor of exacerbations, across all GOLD stages, was a history of exacerbations. The frequent-exacerbation phenotype appeared to be relatively stable over a period of 3 years and could be predicted on the basis of the patient's recall of previous treated events. In addition to its association with more severe disease and prior exacerbations, the phenotype was independently associated with a history of gastroesophageal reflux or heartburn, poorer quality of life, and elevated white-cell count. CONCLUSIONS: Although exacerbations become more frequent and more severe as COPD progresses, the rate at which they occur appears to reflect an independent susceptibility phenotype. This has implications for the targeting of exacerbation-prevention strategies across the spectrum of disease severity. (Funded by GlaxoSmithKline; ClinicalTrials.gov number, NCT00292552.)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20843247/",
+  "metadata": {
+   "pmid": "20843247",
+   "journal": "The New England journal of medicine",
+   "year": "2010"
+  }
+ },
+ {
+  "id": "pubmed:28298398",
+  "source": "pubmed",
+  "title": "Management of COPD exacerbations: a\u00a0European Respiratory Society/American Thoracic Society guideline.",
+  "text": "This document provides clinical recommendations for treatment of chronic obstructive pulmonary disease (COPD) exacerbations.Comprehensive evidence syntheses, including meta-analyses, were performed to summarise all available evidence relevant to the Task Force's questions. The evidence was appraised using the Grading of Recommendations, Assessment, Development and Evaluation approach and the results were summarised in evidence profiles. The evidence syntheses were discussed and recommendations formulated by a multidisciplinary Task Force of COPD experts.After considering the balance of desirable and undesirable consequences, quality of evidence, feasibility, and acceptability of various interventions, the Task Force made: 1) a strong recommendation for noninvasive mechanical ventilation of patients with acute or acute-on-chronic respiratory failure; 2) conditional recommendations for oral corticosteroids in outpatients, oral rather than intravenous corticosteroids in hospitalised patients, antibiotic therapy, home-based management, and the initiation of pulmonary rehabilitation within 3\u2005weeks after hospital discharge; and 3) a conditional recommendation against the initiation of pulmonary rehabilitation during hospitalisation.The Task Force provided recommendations related to corticosteroid therapy, antibiotic therapy, noninvasive mechanical ventilation, home-based management, and early pulmonary rehabilitation in patients having a COPD exacerbation. These recommendations should be reconsidered as new evidence becomes available.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28298398/",
+  "metadata": {
+   "pmid": "28298398",
+   "journal": "The European respiratory journal",
+   "year": "2017"
+  }
+ },
+ {
+  "id": "pubmed:30834543",
+  "source": "pubmed",
+  "title": "Inflammatory endotypes in COPD.",
+  "text": "Chronic obstructive pulmonary disease (COPD) is a major global health problem that is poorly treated by current therapies as it has proved difficult to treat the underlying inflammation, which is largely corticosteroid-resistant in most patients. Although rare genetic endotypes of COPD have been recognized, despite the clinical heterogeneity of COPD, it has proved difficult to identify distinct inflammatory endotypes. Most patients have increased neutrophils and macrophages in sputum, reflecting the increased secretion of neutrophil and monocyte chemotactic mediators in the lungs. However, some patients also have increased eosinophils in sputum and this may be reflected by increased blood eosinophils. Increased blood and sputum eosinophils are associated with more frequent exacerbations and predict a good response to corticosteroids in reducing and treating acute exacerbations. Eosinophilic COPD may represent an overlap with asthma but the mechanism of eosinophilia is uncertain as, although an increase in sputum IL-5 has been detected, anti-IL-5 therapies are not effective in preventing exacerbations. More research is needed to link inflammatory endotypes to clinical manifestations and outcomes in COPD and in particular to predict response to precision medicines.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30834543/",
+  "metadata": {
+   "pmid": "30834543",
+   "journal": "Allergy",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:38919905",
+  "source": "pubmed",
+  "title": "Withdrawal of Inhaled Corticosteroids from Patients with COPD; Effect on Exacerbation Frequency and Lung Function: A Systematic Review.",
+  "text": "BACKGROUND: Inhaled corticosteroid (ICS) therapy has been demonstrated to reduce the risk of COPD exacerbations. It should only be prescribed to COPD patients who are not adequately controlled by dual long-acting bronchodilator therapy and who have \u22652 exacerbations per year and a blood eosinophil count \u2265300cells/\u00b5L. ICS therapy is widely prescribed outside guidelines to COPD patients, making ICS withdrawal an important consideration. This systematic review aims to provide an up-to-date analysis of the effect of ICS withdrawal on exacerbation frequency, change in lung function (FEV1) and to determine the proportion of COPD patients who resume ICS therapy following withdrawal. METHODS: Randomised controlled trials (RCTs) and observational studies which compared ICS withdrawal with ICS continuation treatment were included. Cochrane Central, Web of Science, CINHAL, Embase and OVID Medline were searched. Risk of bias was assessed using the Cochrane RoB2 tool and the Newcastle-Ottawa Scale. Quality assessment of RCTs was conducted using GRADE. Meta-analysis of post-hoc analyses of RCTs of ICS withdrawal, stratified by blood eosinophil count (BEC), was undertaken. RESULTS: Ten RCTs (6642 patients randomised) and 6 observational studies (160,029 patients) were included in the results. When ICS was withdrawn and long-acting bronchodilator therapy was maintained, there was no consistent difference in exacerbation frequency or lung function change between the ICS withdrawal and continuation trial arms. The evidence for these effects was of moderate quality. There was insufficient evidence to draw a firm conclusion on the proportion of patients who resumed ICS therapy following withdrawal (estimated range 12-93% of the participants). DISCUSSION: Withdrawal of ICS therapy from patients with COPD is safe and feasible but should be accompanied by maintenance of bronchodilation therapy for optimal outcomes.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38919905/",
+  "metadata": {
+   "pmid": "38919905",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:22314182",
+  "source": "pubmed",
+  "title": "Chronic obstructive pulmonary disease.",
+  "text": "Chronic obstructive pulmonary disease (COPD) is characterised by progressive airflow obstruction that is only partly reversible, inflammation in the airways, and systemic effects or comorbities. The main cause is smoking tobacco, but other factors have been identified. Several pathobiological processes interact on a complex background of genetic determinants, lung growth, and environmental stimuli. The disease is further aggravated by exacerbations, particularly in patients with severe disease, up to 78% of which are due to bacterial infections, viral infections, or both. Comorbidities include ischaemic heart disease, diabetes, and lung cancer. Bronchodilators constitute the mainstay of treatment: \u03b2(2) agonists and long-acting anticholinergic agents are frequently used (the former often with inhaled corticosteroids). Besides improving symptoms, these treatments are also thought to lead to some degree of disease modification. Future research should be directed towards the development of agents that notably affect the course of disease.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22314182/",
+  "metadata": {
+   "pmid": "22314182",
+   "journal": "Lancet (London, England)",
+   "year": "2012"
+  }
+ },
+ {
+  "id": "pubmed:39210781",
+  "source": "pubmed",
+  "title": "Cardiovascular, Kidney, and Safety Outcomes With GLP-1 Receptor Agonists Alone and in Combination With SGLT2 Inhibitors in Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
+  "text": "BACKGROUND: GLP-1 (glucagon-like peptide-1) receptor agonists and SGLT2 (sodium-glucose cotransporter 2) inhibitors both improve cardiovascular and kidney outcomes in people with type 2 diabetes. We conducted a systematic review and meta-analysis to assess the effects of GLP-1 receptor agonists on clinical outcomes with and without SGLT2 inhibitors. METHODS: We searched MEDLINE and Embase databases from inception until July 12, 2024, for randomized, double-blind, placebo-controlled outcome trials of GLP-1 receptor agonists in type 2 diabetes that reported treatment effects by baseline use of SGLT2 inhibitors, with findings supplemented by unpublished data. We estimated treatment effects by baseline SGLT2 inhibitor use using inverse variance-weighted meta-analysis. The main cardiovascular outcomes were major adverse cardiovascular events (nonfatal myocardial infarction, stroke, or cardiovascular death) and hospitalization for heart failure. Kidney outcomes included a composite of \u226550% reduction in estimated glomerular filtration rate, kidney failure or death caused by kidney failure, and annualized rate of decline in estimated glomerular filtration rate (estimated glomerular filtration rate slope). Serious adverse events and severe hypoglycemia were also evaluated. This meta-analysis was registered on the International Prospective Register of Systematic Reviews (PROSPERO; CRD42024565765). RESULTS: We identified 3 trials with 1743 of 17\u2009072 (10.2%) participants with type 2 diabetes receiving an SGLT2 inhibitor at baseline. GLP-1 receptor agonists reduced the risk of major adverse cardiovascular events by 21% (hazard ratio [HR], 0.79 [95% CI, 0.71-0.87]), with consistent effects in those receiving and not receiving SGLT2 inhibitors at baseline (HR, 0.77 [95% CI, 0.54-1.09] and HR, 0.79 [95% CI, 0.71-0.87], respectively; P-heterogeneity=0.78). The effect on hospitalization for heart failure was similarly consistent regardless of SGLT2 inhibitor use (HR, 0.58 [95% CI, 0.36-0.93] and HR, 0.73 [95% CI, 0.63-0.85]; P-heterogeneity=0.26). Effects on the composite kidney outcome (risk ratio, 0.79 [95% CI, 0.66-0.95]) and estimated glomerular filtration rate slope (0.78 mL",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39210781/",
+  "metadata": {
+   "pmid": "39210781",
+   "journal": "Circulation",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:38456601",
+  "source": "pubmed",
+  "title": "SGLT2 inhibitors: from glucose-lowering to cardiovascular benefits.",
+  "text": "An increasing number of individuals are at high risk of type 2 diabetes (T2D) and its cardiovascular complications, including heart failure (HF), chronic kidney disease (CKD), and eventually premature death. The sodium-glucose co-transporter-2 (SGLT2) protein sits in the proximal tubule of human nephrons to regulate glucose reabsorption and its inhibition by gliflozins represents the cornerstone of contemporary T2D and HF management. Herein, we aim to provide an updated overview of the pleiotropy of gliflozins, provide mechanistic insights and delineate related cardiovascular (CV) benefits. By discussing contemporary evidence obtained in preclinical models and landmark randomized controlled trials, we move from bench to bedside across the broad spectrum of cardio- and cerebrovascular diseases. With landmark randomized controlled trials confirming a reduction in major adverse CV events (MACE; composite endpoint of CV death, non-fatal myocardial infarction, and non-fatal stroke), SGLT2 inhibitors strongly mitigate the risk for heart failure hospitalization in diabetics and non-diabetics alike while conferring renoprotection in specific patient populations. Along four major pathophysiological axes (i.e. at systemic, vascular, cardiac, and renal levels), we provide insights into the key mechanisms that may underlie their beneficial effects, including gliflozins' role in the modulation of inflammation, oxidative stress, cellular energy metabolism, and housekeeping mechanisms. We also discuss how this drug class controls hyperglycaemia, ketogenesis, natriuresis, and hyperuricaemia, collectively contributing to their pleiotropic effects. Finally, evolving data in the setting of cerebrovascular diseases and arrhythmias are presented and potential implications for future research and clinical practice are comprehensively reviewed.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38456601/",
+  "metadata": {
+   "pmid": "38456601",
+   "journal": "Cardiovascular research",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:34216571",
+  "source": "pubmed",
+  "title": "SGLT2 inhibitors and GLP-1 receptor agonists: established and emerging indications.",
+  "text": "SGLT2 inhibitors and GLP-1 receptor agonists are used in patients with type 2 diabetes as glucose lowering therapies, with additional benefits of weight loss and blood pressure reduction. Data from cardiovascular outcome trials have highlighted that these drugs confer protection against major cardiovascular disease in those with established atherosclerotic cardiovascular disease, reduce the risk of admission to hospital for heart failure, and reduce cardiovascular and all-cause mortality. Ongoing research using hard renal endpoints such as end stage kidney disease rather than surrogate markers might clarify the renoprotective benefits of both agents. When used for glucose lowering, SGLT2 inhibitors are most effective if the estimated glomerular filtration rate is more than 60 ml per min per 1\u00b773m2 at initiation and should be avoided where there is a risk of diabetic ketoacidosis. GLP-1 receptor agonists are contraindicated in those with a history of medullary thyroid cancer and used with caution in patients with a history of pancreatitis of a known cause. These drugs are now second-line, or even arguably first-line, glucose lowering therapies in patients with cardiorenal disease, irrespective of glycaemic control. If an SGLT2 inhibitor or GLP-1 receptor agonist is considered suitable in patients with type 2 diabetes, treatment should be prioritised according to existing evidence: GLP-1 receptor agonists should be considered in patients at a high risk of, or with established, cardiovascular disease and SGLT2 inhibitors considered for patients with heart failure (with reduced ejection fraction) or chronic kidney disease (with or without established cardiovascular disease). There is now compelling data on the benefits of these drugs for a range of other clinical indications even without type 2 diabetes, including for GLP-1 receptor agonists in patients with obesity and overweight with weight-related comorbidities.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34216571/",
+  "metadata": {
+   "pmid": "34216571",
+   "journal": "Lancet (London, England)",
+   "year": "2021"
+  }
+ },
+ {
+  "id": "pubmed:38179304",
+  "source": "pubmed",
+  "title": "Comparative cardiovascular benefits of individual SGLT2 inhibitors in type 2 diabetes and heart failure: a systematic review and network meta-analysis of randomized controlled trials.",
+  "text": "BACKGROUND: In patients with type 2 diabetes (T2D) and a history of heart failure (HF), sodium-glucose cotransporter-2 inhibitors (SGLT2is) have demonstrated cardiovascular (CV) benefits. However, the comparative efficacy of individual SGLT2is remains uncertain. This network meta-analysis (NMA) compared the efficacy and safety of five SGLT2is (canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, and sotagliflozin) on CV outcomes in these patients. MATERIALS AND METHODS: PubMed, Embase, and the Cochrane Central Register of Controlled Trials were searched up to September 23, 2022, to identify all randomized controlled trials (RCTs) comparing SGLT2is to placebo in T2D patients with HF. The main outcomes included composite CV death/heart failure hospitalization (HFH), HFH, CV death, all-cause mortality, and adverse events. Pairwise and NMA approaches were applied. RESULTS: Our analysis included 11 RCTs with a total of 20,438 patients with T2D and HF. All SGLT2is significantly reduced HFH compared to standard of care (SoC) alone. \"Add-on\" SGLT2is, except ertugliflozin, significantly reduced composite CV death/HFH relative to SoC alone. Moreover, canagliflozin had lower composite CV death/HFH compared to dapagliflozin. Based on the surface under the cumulative ranking curve (SUCRA), the top-ranked SGLT2is for reducing HFH were canagliflozin (95.5%), sotagliflozin (66.0%), and empagliflozin (57.2%). Head-to-head comparisons found no significant differences between individual SGLT2is in reducing CV death. \"Add-on\" SGLT2is reduced all-cause mortality compared with SoC alone, although only dapagliflozin was statistically significant. No SGLT2is were significantly associated with serious adverse events. A sensitivity analysis focusing on HF-specific trials found that dapagliflozin, empagliflozin, and sotagliflozin significantly reduced composite CV death/HFH, consistent with the main analysis. However, no significant differences were identified from their head-to-head comparisons in the NMA. The SUCRA indicated that sotagliflozin had the highest probability of reducing composite CV death/HFH (97.6%), followed by empagliflozin (58.4%) and dapagliflozin (44.0%). CONCL",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38179304/",
+  "metadata": {
+   "pmid": "38179304",
+   "journal": "Frontiers in endocrinology",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:38913113",
+  "source": "pubmed",
+  "title": "Is There a Role for SGLT2 Inhibitors in Patients with End-Stage Kidney Disease?",
+  "text": "PURPOSE OF REVIEW: Chronic kidney disease and end-stage kidney disease (ESKD) are well-established risk factors for cardiovascular disease (CVD), the leading cause of mortality in the dialysis population. Conventional therapies, such as statins, blood pressure control, and renin-angiotensin-aldosterone system blockade, have inadequately addressed this cardiovascular risk, highlighting the unmet need for effective treatment strategies. Sodium-glucose transporter 2 (SGLT2) inhibitors have demonstrated significant renal and cardiovascular benefits among patients with type 2 diabetes, heart failure, or CKD at risk of progression. Unfortunately, efficacy data in dialysis patients is lacking as ESKD was an exclusion criterion for all major clinical trials of SGLT2 inhibitors. This review explores the potential of SGLT2 inhibitors in improving cardiovascular outcomes among patients with ESKD, focusing on their direct cardiac effects. RECENT FINDINGS: Recent clinical and preclinical studies have shown promising data for the application of SGLT2 inhibitors to the dialysis population. SGLT2 inhibitors may provide cardiovascular benefits to dialysis patients, not only indirectly by preserving the remaining kidney function and improving anemia but also directly by lowering intracellular sodium and calcium levels, reducing inflammation, regulating autophagy, and alleviating oxidative stress and endoplasmic reticulum stress within cardiomyocytes and endothelial cells. This review examines the current clinical evidence and experimental data supporting the use of SGLT2 inhibitors, discusses its potential safety concerns, and outlines ongoing clinical trials in the dialysis population. Further research is needed to evaluate the safety and effectiveness of SGLT2 inhibitor use among patients with ESKD.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38913113/",
+  "metadata": {
+   "pmid": "38913113",
+   "journal": "Current hypertension reports",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:35145275",
+  "source": "pubmed",
+  "title": "Kidney and heart failure outcomes associated with SGLT2 inhibitor use.",
+  "text": "Chronic kidney disease (CKD) and heart failure affect many people worldwide. Despite the availability of pharmacological treatments, both diseases remain associated with considerable morbidity and mortality. After observations that sodium-glucose co-transporter 2 (SGLT2) inhibitors - originally developed as glucose-lowering agents - improved cardiovascular and renal outcomes in patients with type 2 diabetes, dedicated trials were initiated to evaluate the cardiovascular and kidney protective effects in patients with CKD or heart failure. The results of these clinical trials and subsequent detailed analyses have shown that the benefits of SGLT2 inhibitors are consistent across many patient subgroups, including those with and without type 2 diabetes, at different stages of CKD, and in patients with heart failure with preserved or reduced ejection fraction. In addition, post-hoc analyses revealed that SGLT2 inhibitors reduce the risk of anaemia and hyperkalaemia in patients with CKD. With respect to their safety, SGLT2 inhibitors are generally well tolerated. More specifically, no increased risk of hypoglycaemia has been observed in patients with CKD or heart failure without diabetes and they do not increase the risk of acute kidney injury. SGLT2 inhibitors therefore provide clinicians with an exciting new treatment option for patients with CKD and heart failure.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35145275/",
+  "metadata": {
+   "pmid": "35145275",
+   "journal": "Nature reviews. Nephrology",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:38834489",
+  "source": "pubmed",
+  "title": "Risk of perioperative discontinuation of SGLT2 inhibitors.",
+  "text": "When sodium-glucose cotransporter-2 (SGLT2) inhibitors were primarily prescribed for treatment of diabetes mellitus, guidelines recommended withholding SGLT2 inhibitors before surgery to mitigate the associated risk of ketoacidosis. However, currently, SGLT2 inhibitors are an established therapy for patients with heart failure, and there is evidence that withholding SGLT2 inhibitors can worsen these patients' cardiovascular risk profile. We present an updated risk-benefit analysis of withholding SGLT2 inhibitors before surgery, focusing on patients with heart failure and addressing the risk of ketoacidosis and its treatment in these patients. Clinicians should consider perioperative continuation of SGLT2 inhibitors when prescribed for treatment of heart failure.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38834489/",
+  "metadata": {
+   "pmid": "38834489",
+   "journal": "British journal of anaesthesia",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:31804352",
+  "source": "pubmed",
+  "title": "Effects of SGLT2 inhibitors on cardiovascular outcomes and mortality in type 2 diabetes: A meta-analysis.",
+  "text": "BACKGROUND: Optimal glycemic control is required to restrain the increase of cardiovascular events in patients with type 2 diabetes. The effects of sodium-glucose cotransporter-2 (SGLT-2) inhibitors on cardiovascular events and mortality in those patients are not well established. This meta-analysis was conducted to assess the effects of SGLT2 inhibitors on cardiovascular events and mortality in patients with type 2 diabetes. METHODS: We conducted a systematic literature search of Medline, Embase and Cochrane Library and included randomized controlled trials (RCTs) of 3 different SGLT2 inhibitors (canagliflozin, dapagliflozin and empagliflozin) that evaluated the effects on cardiovascular outcomes and mortality in the final meta-analysis. The intervention arm was defined either as SGLT2 inhibitor monotherapy or as SGLT2 inhibitor add-on to other non-SGLT2 inhibitor antidiabetic agents (ADAs). RESULTS: Forty-two trials with a total of 61,076 patients with type 2 diabetes were included in the meta-analysis. Compared with the control, SGLT2 inhibitor treatment was associated with a reduction in the incidence of major adverse cardiovascular events (MACEs) (OR\u200a=\u200a0.86, 95% CI 0.80-0.93, P\u200a<\u200a.0001), myocardial infarction (OR\u200a=\u200a0.86, 95% CI 0.79-0.94, P\u200a=\u200a.001), cardiovascular mortality (OR\u200a=\u200a0.74, 95% CI 0.67-0.81, P\u200a<\u200a.0001) and all cause mortality (OR\u200a=\u200a0.85, 95% CI 0.79-0.92, P\u200a<\u200a.0001). However, the risk of ischemic stroke was not reduced after SGLT2 inhibitor treatment in patients with type 2 diabetes (OR\u200a=\u200a0.95, 95% CI 0.85-1.07, P\u200a=\u200a.42). CONCLUSION: These data suggest a decreased risk of harm with SGLT2 inhibitor as a class with respect to cardiovascular events and mortality.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31804352/",
+  "metadata": {
+   "pmid": "31804352",
+   "journal": "Medicine",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:40679934",
+  "source": "pubmed",
+  "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline.",
+  "text": "BACKGROUND: Understanding of the diagnosis and treatment of adults with community-acquired pneumonia (CAP) has evolved thanks to new evidence, experience, and emerging technologies. This document updates evidence-based clinical practice guidelines on four key questions for the diagnosis and management of adult patients with CAP. METHODS: A multidisciplinary panel integrated systematic reviews of comparative evidence with other relevant research and clinical experience, then applied Grading of Recommendations, Assessment, Development and Evaluation methodology to produce recommendations using the Evidence to Decision Framework. RESULTS: The panel formulated clinical recommendations that address questions related to CAP, including lung ultrasound for diagnosis, empiric antibacterial therapy if a test result for a respiratory virus is positive, antibiotic duration, and the use of systemic corticosteroids. CONCLUSIONS: The panel formulated and provided the rationale for recommendations on selected diagnostic and treatment strategies for adult patients with CAP.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40679934/",
+  "metadata": {
+   "pmid": "40679934",
+   "journal": "American journal of respiratory and critical care medicine",
+   "year": "2026"
+  }
+ },
+ {
+  "id": "pubmed:40749837",
+  "source": "pubmed",
+  "title": "Duration of antibiotic treatment for community-acquired pneumonia.",
+  "text": "Previous guidelines have recommended 5-day antibiotic treatment for community-acquired pneumonia (CAP) patients manifesting clinical improvement after 48-72\u00a0h, and seven-day treatment for other, uncomplicated forms of CAP. Three meta-analyses and two randomized double-blind trials have confirmed the non-inferiority of short (3-7\u00a0days) as compared to long treatments (>7 days). A trial involving young patients with few comorbidities demonstrated the efficacy of 3-day treatment by amoxicillin in the event of clinical improvement at D3. A second trial, which involved older patients with more comorbidities, validated three-day antibiotic treatment by injectable beta-lactams for patients stabilized at D3. The 2025 guidelines adopt a personalized approach premised on attainment of clinical stability: three days of antibiotic treatment for non-severe or moderate CAP stabilized at D3, five days when stability is achieved by D5, and seven days for other, uncomplicated forms of community-acquired pneumonia. Only when complications occur is prolonged duration indicated. The ensuing recommendations are aimed at reducing antibiotic exposure while maintaining optimal efficacy of treatment for community-acquired pneumonia.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40749837/",
+  "metadata": {
+   "pmid": "40749837",
+   "journal": "Infectious diseases now",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:36517046",
+  "source": "pubmed",
+  "title": "Severe community-acquired pneumonia.",
+  "text": "Severe community-acquired pneumonia is the most life-threatening form of community-acquired pneumonia, characterised by intensive care unit admission and high morbidity and mortality. In this review article, we cover in depth six aspects of severe community-acquired pneumonia that are still controversial: use of PCR molecular techniques for microbial diagnosis; the role of biomarkers for initial management; duration of treatment, macrolides or quinolones in the initial empirical antibiotic therapy; the use of prediction scores for drug-resistant pathogens to modify initial empiric therapy; the use of noninvasive mechanical ventilation and high-flow nasal oxygen; and the use of corticosteroids as adjunctive therapy in severe community-acquired pneumonia.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36517046/",
+  "metadata": {
+   "pmid": "36517046",
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:38169463",
+  "source": "pubmed",
+  "title": "Community-acquired bacterial pneumonia in children: an update on antibiotic duration and immunization strategies.",
+  "text": "PURPOSE OF REVIEW: This review is structured to update clinicians on the epidemiology, antibiotic treatment, and prevention of pediatric bacterial pneumonia. The review provides information regarding the current research on antibiotic management for bacterial pneumonia and the newest immunization recommendations to prevent pneumococcal pneumonia and other respiratory infections. RECENT FINDINGS: The recommended length of antibiotic therapy for bacterial pneumonia has been discrepant between low-income and high-income countries. Recently, randomized controlled trials conducted in high-income countries provided evidence to support a short antibiotic course (3-5\u200adays) for uncomplicated bacterial pneumonia in otherwise healthy children. The negative impact of inaccurate penicillin allergy labels in children with pneumonia has emphasized the importance of prompt allergy de-labeling. Newer pneumococcal vaccines are recommended for children and are expected to have a significant impact on bacterial pneumonia rates. SUMMARY: Pediatric bacterial pneumonia is an important contributor to childhood morbidity and mortality. A short antibiotic course seems to be sufficient for the outpatient management of uncomplicated bacterial pneumonia; however, more studies are required in the inpatient setting. Future studies will inform the impact of recently introduced pneumococcal and respiratory syncytial virus vaccines on the epidemiology of bacterial pneumonia.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38169463/",
+  "metadata": {
+   "pmid": "38169463",
+   "journal": "Current opinion in pediatrics",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:35040920",
+  "source": "pubmed",
+  "title": "Short- vs Standard-Course Outpatient Antibiotic Therapy for Community-Acquired Pneumonia in Children: The SCOUT-CAP Randomized Clinical Trial.",
+  "text": "IMPORTANCE: Childhood community-acquired pneumonia (CAP) is usually treated with 10 days of antibiotics. Shorter courses may be effective with fewer adverse effects and decreased potential for antibiotic resistance. OBJECTIVE: To compare a short (5-day) vs standard (10-day) antibiotic treatment strategy for CAP in young children. DESIGN, SETTING, AND PARTICIPANTS: Randomized double-blind placebo-controlled clinical trial in outpatient clinic, urgent care, or emergency settings in 8 US cities. A total of 380 healthy children aged 6 to 71 months with nonsevere CAP demonstrating early clinical improvement were enrolled from December 2, 2016, to December 16, 2019. Data were analyzed from January to September 2020. INTERVENTION: On day 6 of their originally prescribed therapy, participants were randomized 1:1 to receive 5 days of matching placebo or 5 additional days of the same antibiotic. MAIN OUTCOMES AND MEASURES: The primary end point was the end-of-treatment response adjusted for duration of antibiotic risk (RADAR), a composite end point that ranks each child's clinical response, resolution of symptoms, and antibiotic-associated adverse effects in an ordinal desirability of outcome ranking (DOOR). Within each DOOR rank, participants were further ranked by the number of antibiotic days, assuming that shorter antibiotic durations were more desirable. Using RADAR, the probability of a more desirable outcome was estimated for the short- vs standard-course strategy. In a subset of children, throat swabs were collected between study days 19 and 25 to quantify antibiotic resistance genes in oropharyngeal flora. RESULTS: A total of 380 children (189 randomized to short course and 191 randomized to standard course) made up the study population. The mean (SD) age was 35.7 (17.2) months, and 194 participants (51%) were male. Of the included children, 8 were Asian, 99 were Black or African American, 234 were White, 32 were multiracial, and 7 were of unknown or unreported race; 33 were Hispanic or Latino, 344 were not Hispanic or Latino, and 3 were of unknown or unreported ethnicity. There were no differences between strategies in the DOOR or its individual components. Fewe",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35040920/",
+  "metadata": {
+   "pmid": "35040920",
+   "journal": "JAMA pediatrics",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:35579504",
+  "source": "pubmed",
+  "title": "Antibiotic Treatment Duration for Community-Acquired Pneumonia in Outpatient Children in High-Income Countries-A Systematic Review and Meta-Analysis.",
+  "text": "BACKGROUND: The optimal treatment duration of community-acquired pneumonia (CAP) in children has been controversial in high-income countries. We conducted a meta-analysis to compare short antibiotic treatment (3-5 days) with longer treatment (7-10 days) among children aged \u22656 months. METHODS: On 31 January 2022, we searched PubMed, Scopus, and Web of Science databases for studies published in English from 2003 to 2022. We included randomized controlled trials focusing on antibiotic treatment duration in children with CAP treated as outpatients. We calculated risk differences (RDs) with 95% confidence intervals and used the fixed-effect model (low heterogeneity). Our main outcome was treatment failure, defined as need for retreatment or hospitalization within 1 month. Our secondary outcome was presence of antibiotic-related harms. RESULTS: A total of 541 studies were screened, and 4 studies with 1541 children were included in the review. Three studies had low risk of bias, and one had some concerns. All 4 studies assessed treatment failures, and the RD was 0.1% (95% confidence interval, -3.0% to 2.0%) with high quality of evidence. Two studies (1194 children) assessed adverse events related to antibiotic treatment, and the RD was 0.0% (-5.0% to 5.0%) with moderate quality of evidence. The diagnostic criteria varied between the included studies. CONCLUSIONS: A short antibiotic treatment duration of 3-5 days was equally effective and safe compared with the longer (current) recommendation of 7-10 days in children aged \u22656 months with CAP. We suggest that short antibiotic courses can be implemented in treatment of pediatric CAP.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35579504/",
+  "metadata": {
+   "pmid": "35579504",
+   "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:41524797",
+  "source": "pubmed",
+  "title": "Severe community-acquired pneumonia: current concepts and controversies.",
+  "text": "Community-acquired pneumonia, particularly in its severe forms (sCAP), remains a major public health problem due to its frequency, immediate and delayed complications, and the cost of treatment. Although rare, resistant pathogens could make it increasingly difficult to choose an empirical antibiotic treatment. Rapid molecular microbiological diagnostic techniques could help guide this choice, but their role needs to be better evaluated and their cost may be an obstacle to their widespread use. The duration of treatment tends to be decreasing, but could be guided by clinical progression and possibly biomarkers. As a disorder of dysregulated systemic inflammation, sCAP is potentially eligible for immunomodulatory treatment. Three recent high-powered randomized trials on corticosteroids have yielded conflicting results. There is a need to better define which patients are likely to benefit, perhaps those with a marked inflammatory syndrome, and in any case not those with influenza. Some macrolides also have a potential immunomodulatory effect. Other treatments are currently being investigated. Supportive care, particularly respiratory support, remains essential. It is not specific to sCAP and must be tailored to the severity of the patient's condition.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41524797/",
+  "metadata": {
+   "pmid": "41524797",
+   "journal": "Intensive care medicine",
+   "year": "2026"
+  }
+ },
+ {
+  "id": "pubmed:36948555",
+  "source": "pubmed",
+  "title": "Optimal duration of antibiotic treatment for community-acquired pneumonia in adults: a systematic review and duration-effect meta-analysis.",
+  "text": "OBJECTIVES: To find the optimal treatment duration with antibiotics for community-acquired pneumonia (CAP) in adults. DESIGN: Systematic review and duration-effect meta-analysis. DATA SOURCES: MEDLINE, Embase and CENTRAL through 25 August 2021. ELIGIBILITY CRITERIA: All randomised controlled trials comparing the same antibiotics used at the same daily dosage but for different durations for CAP in adults. Both outpatients and inpatients were included but not those admitted to intensive care units. We imposed no date, language or publication status restriction. DATA EXTRACTION AND SYNTHESIS: Data extraction by two independent reviewers. We conducted a random-effects, one-stage duration-effect meta-analysis with restricted cubic splines. We tested the non-inferiority with the prespecified non-inferiority margin of 10% examined against 10 days . The primary outcome was clinical improvement on day 15 (range 7-45 days). SECONDARY OUTCOMES: all-cause mortality, serious adverse events and clinical improvement on day 30 (15-60 days). RESULTS: We included nine trials (2399 patients with a mean (SD) age of 61.2 (22.1); 39% women). The duration-effect curve was monotonic with longer duration leading to a lower probability of improvement, and shorter treatment duration (3-9 days) was likely to be non-inferior to 10-day treatment. Harmful outcome curves indicated no association. The weighted average percentage of the primary outcome in the 10-day treatment arms was 68%. Using that average, the absolute clinical improvement rates of the following durations were: 3-day treatment 75% (95% CI: 68% to 81%), 5-day treatment 72% (95% CI: 66% to 78%) and 7-day treatment 69% (95% CI: 61% to 76%). CONCLUSIONS: Shorter treatment duration (3-5 days) probably offers the optimal balance between efficacy and treatment burden for treating CAP in adults if they achieved clinical stability. However, the small number of included studies and the overall moderate-to-high risk of bias may compromise the certainty of the results. Further research on the shorter duration range is required. PROSPERO REGISTRATION NUMBER: CRD 42021273357.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36948555/",
+  "metadata": {
+   "pmid": "36948555",
+   "journal": "BMJ open",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:38367642",
+  "source": "pubmed",
+  "title": "Heart failure with preserved ejection fraction: everything the clinician needs to know.",
+  "text": "Heart failure with preserved ejection fraction (HFpEF) is increasingly recognised and diagnosed in clinical practice, a trend driven by an ageing population and a rise in contributing comorbidities, such as obesity and diabetes. Representing at least half of all heart failure cases, HFpEF is recognised as a complex clinical syndrome. Its diagnosis and management are challenging due to its diverse pathophysiology, varied epidemiological patterns, and evolving diagnostic and treatment approaches. This Seminar synthesises the latest insights on HFpEF, integrating findings from recent clinical trials, epidemiological research, and the latest guideline recommendations. We delve into the definition, pathogenesis, epidemiology, diagnostic criteria, and management strategies (non-pharmacological and pharmacological) for HFpEF. We highlight ongoing clinical trials and future developments in the field. Specifically, this Seminar offers practical guidance tailored for primary care practitioners, generalists, and cardiologists who do not specialise in heart failure, simplifying the complexities in the diagnosis and management of HFpEF. We provide practical, evidence-based recommendations, emphasising the importance of addressing comorbidities and integrating the latest pharmacological treatments, such as SGLT2 inhibitors.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38367642/",
+  "metadata": {
+   "pmid": "38367642",
+   "journal": "Lancet (London, England)",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:27358439",
+  "source": "pubmed",
+  "title": "Phenotype-Specific Treatment of Heart Failure With Preserved Ejection Fraction: A Multiorgan Roadmap.",
+  "text": "Heart failure (HF) with preserved ejection fraction (EF; HFpEF) accounts for 50% of HF cases, and its prevalence relative to HF with reduced EF continues to rise. In contrast to HF with reduced EF, large trials testing neurohumoral inhibition in HFpEF failed to reach a positive outcome. This failure was recently attributed to distinct systemic and myocardial signaling in HFpEF and to diversity of HFpEF phenotypes. In this review, an HFpEF treatment strategy is proposed that addresses HFpEF-specific signaling and phenotypic diversity. In HFpEF, extracardiac comorbidities such as metabolic risk, arterial hypertension, and renal insufficiency drive left ventricular remodeling and dysfunction through systemic inflammation and coronary microvascular endothelial dysfunction. The latter affects left ventricular diastolic dysfunction through macrophage infiltration, resulting in interstitial fibrosis, and through altered paracrine signaling to cardiomyocytes, which become hypertrophied and stiff because of low nitric oxide and cyclic guanosine monophosphate. Systemic inflammation also affects other organs such as lungs, skeletal muscle, and kidneys, leading, respectively, to pulmonary hypertension, muscle weakness, and sodium retention. Individual steps of these signaling cascades can be targeted by specific interventions: metabolic risk by caloric restriction, systemic inflammation by statins, pulmonary hypertension by phosphodiesterase 5 inhibitors, muscle weakness by exercise training, sodium retention by diuretics and monitoring devices, myocardial nitric oxide bioavailability by inorganic nitrate-nitrite, myocardial cyclic guanosine monophosphate content by neprilysin or phosphodiesterase 9 inhibition, and myocardial fibrosis by spironolactone. Because of phenotypic diversity in HFpEF, personalized therapeutic strategies are proposed, which are configured in a matrix with HFpEF presentations in the abscissa and HFpEF predispositions in the ordinate.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27358439/",
+  "metadata": {
+   "pmid": "27358439",
+   "journal": "Circulation",
+   "year": "2016"
+  }
+ },
+ {
+  "id": "pubmed:38184132",
+  "source": "pubmed",
+  "title": "Beta-blocker therapy in heart failure with preserved ejection fraction (B-HFpEF): A systematic review and meta-analysis.",
+  "text": "INTRODUCTION: While beta-blockers are considered the cornerstone of treatment for heart failure with reduced ejection fraction, the same may not apply to patients with heart failure with preserved ejection fraction (HFpEF). To date, the benefit of beta-blockers remains uncertain, and there is no current consensus on their effectiveness. This study sought to evaluate the efficacy of beta-blockers on mortality and rehospitalization among patients with HFpEF. METHODS: A systematic review and meta-analysis of randomized or observational cohort studies examined the efficacy of beta-blocker therapy in comparison with placebo, control, or standard medical care in patients with HFpEF, defined as left ventricular ejection fraction \u226550\u00a0%. The main endpoints were mortality (i.e., all-cause and cardiovascular), rehospitalization (i.e., all-cause and for heart failure) and a composite of the two. RESULTS: Out of the 13,189 records initially identified, 16 full-text records met the inclusion criteria and were analyzed recruiting a total of 27,188 patients. The mean age range was 62-84 years old, predominantly female, with HFpEF in which 63.4\u00a0% of patients received a beta-blocker and 36.6\u00a0% did not. The pooled analysis of included cohort studies, of variable follow-up durations, showed a significant reduction in all-cause mortality by 19\u00a0% (odds ratio (OR) 0.81; 95\u00a0% confidence interval (CI): 0.65-0.99, p\u00a0=\u00a00.044) whereas rehospitalization for heart failure (OR 1.13; 95\u00a0% CI: 0.91-1.41, p\u00a0=\u00a00.27) or its composite with all-cause mortality (OR 1.01; 95\u00a0% CI: 0.78-1.32, p\u00a0=\u00a00.92) were similar between the beta-blocker and control groups. CONCLUSION: This meta-analysis showed that beta-blocker therapy has the potential to reduce all-cause mortality in patients with HFpEF based on observational studies. Nevertheless, it did not affect rehospitalization for heart failure or its composite with all-cause mortality. Large scale randomized trials are needed to clarify this uncertainty.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38184132/",
+  "metadata": {
+   "pmid": "38184132",
+   "journal": "Current problems in cardiology",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:29141781",
+  "source": "pubmed",
+  "title": "Heart Failure With Preserved, Borderline, and Reduced Ejection Fraction: 5-Year Outcomes.",
+  "text": "BACKGROUND: Patients with heart failure (HF) have a poor prognosis and are categorized by ejection fraction (EF). OBJECTIVES: This study sought to characterize differences in outcomes in patients hospitalized with heart failure\u00a0with\u00a0preserved ejection fraction (HFpEF) (EF\u00a0\u226550%), heart failure with borderline ejection fraction (HFbEF) (EF\u00a041%\u00a0to\u00a049%), and heart failure with reduced ejection fraction (HFrEF) (EF\u00a0\u226440%). METHODS: Data from GWTG-HF (Get With The Guidelines-Heart Failure) were linked to Medicare data for longitudinal follow-up. Multivariable models were constructed to examine 5-year outcomes and to compare survival to median survival of the U.S. RESULTS: A total of 39,982 patients from 254 hospitals who were admitted for HF between 2005 and 2009 were included: 18,299 (46%) had HFpEF, 3,285 (8.2%) had HFbEF, and 18,398 (46%) had HFrEF. Overall, median survival was 2.1 years. In risk-adjusted survival analysis, all 3 groups had similar 5-year mortality (HFrEF 75.3% vs. HFpEF 75.7%; hazard ratio: 0.99 [95% confidence interval: 0.958 to 1.022]; HFbEF 75.7% vs. HFpEF 75.7%; hazard ratio: 0.99 [95% confidence interval: 0.947 to 1.046]). In risk-adjusted analyses, the composite of mortality and rehospitalization was similar for all subgroups. Cardiovascular and HF readmission rates were higher in those with HFrEF and HFbEF compared with those with HFpEF. When compared with the U.S. population, HF patients across all age and EF groups had markedly\u00a0lower median survival. CONCLUSIONS: Among patients hospitalized with HF, patients across the EF spectrum have a similarly poor 5-year survival with an elevated risk for cardiovascular and HF admission. These findings underscore the need to improve treatment of patients with HF.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29141781/",
+  "metadata": {
+   "pmid": "29141781",
+   "journal": "Journal of the American College of Cardiology",
+   "year": "2017"
+  }
+ },
+ {
+  "id": "pubmed:39400108",
+  "source": "pubmed",
+  "title": "Empagliflozin and other SGLT2 inhibitors in patients with heart failure and preserved ejection fraction: a systematic review and meta-analysis.",
+  "text": "BACKGROUND: Heart failure (HF) is a highly prevalent disease, among the primary factors contributing to morbidity and death. One of its types is heart failure with preserved ejection fraction (HFpEF) comprising 40%-50% of newly diagnosed HF cases. Despite the high prevalence of HFpEF, there is still a lack of knowledge regarding the best drugs and treatment approaches to be used. However, the sodium-glucose co-transporter 2 (SGLT2) inhibitors could be a promising treatment. OBJECTIVES: To examine SGLT2 inhibitors' effect on hospitalization, cardiovascular death, and estimated glomerular filtration rate (eGFR) in HFpEF patients. SEARCH METHODS: We conducted searches for randomized controlled trials (RCTs) in PubMed, Embase, Scopus, and Web of Science up to July 2024. SELECTION CRITERIA: We chose RCTs that examined the effects of SGLT2 inhibitors and placebo in individuals with higher than 40% ejection fraction (HFpEF). DATA COLLECTION AND ANALYSIS: The methodology for the systematic review and meta-analysis was in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analysis. MAIN RESULTS: We included 8 studies with 16,509 participants. Drugs examined in our paper included empagliflozin, dapagliflozin, sotogliflozin, and ertugliflozin. Various outcomes were analyzed in different papers. However, different SGLT2 inhibitors lead to a decreased risk of cardiovascular hospitalization and kidney injury. Our meta-analysis showed a decreased risk of cardiovascular hospitalization but not death due to cardiovascular causes or other causes. These results were regardless of baseline status of eGFR, systolic blood pressure, atrial fibrillation or flutter, diabetes mellitus, sex, body mass index, and nt-proBNP. The included studies were of moderate to high quality. CONCLUSION: For individuals with HFpEF, SGLT2 inhibitors have been proven to be a safe and effective medication. However, more studies are needed for longer durations, reporting adverse events, effects on exercise tolerance, and other secondary outcomes.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39400108/",
+  "metadata": {
+   "pmid": "39400108",
+   "journal": "Therapeutic advances in cardiovascular disease",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:16855265",
+  "source": "pubmed",
+  "title": "Trends in prevalence and outcome of heart failure with preserved ejection fraction.",
+  "text": "BACKGROUND: The prevalence of heart failure with preserved ejection fraction may be changing as a result of changes in population demographics and in the prevalence and treatment of risk factors for heart failure. Changes in the prevalence of heart failure with preserved ejection fraction may contribute to changes in the natural history of heart failure. We performed a study to define secular trends in the prevalence of heart failure with preserved ejection fraction among patients at a single institution over a 15-year period. METHODS: We studied all consecutive patients hospitalized with decompensated heart failure at Mayo Clinic Hospitals in Olmsted County, Minnesota, from 1987 through 2001. We classified patients as having either preserved or reduced ejection fraction. The patients were also classified as community patients (Olmsted County residents) or referral patients. Secular trends in the type of heart failure, associated cardiovascular disease, and survival were defined. RESULTS: A total of 6076 patients with heart failure were discharged over the 15-year period; data on ejection fraction were available for 4596 of these patients (76 percent). Of these, 53 percent had a reduced ejection fraction and 47 percent had a preserved ejection fraction. The proportion of patients with the diagnosis of heart failure with preserved ejection fraction increased over time and was significantly higher among community patients than among referral patients (55 percent vs. 45 percent). The prevalence rates of hypertension, atrial fibrillation, and diabetes among patients with heart failure increased significantly over time. Survival was slightly better among patients with preserved ejection fraction (adjusted hazard ratio for death, 0.96; P=0.01). Survival improved over time for those with reduced ejection fraction but not for those with preserved ejection fraction. CONCLUSIONS: The prevalence of heart failure with preserved ejection fraction increased over a 15-year period, while the rate of death from this disorder remained unchanged. These trends underscore the importance of this growing public health problem.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16855265/",
+  "metadata": {
+   "pmid": "16855265",
+   "journal": "The New England journal of medicine",
+   "year": "2006"
+  }
+ },
+ {
+  "id": "pubmed:29498023",
+  "source": "pubmed",
+  "title": "Treatment of Heart Failure with Preserved Ejection Fraction.",
+  "text": "Heart failure with preserved ejection fraction (HFpEF) is a growing epidemiologic problem affecting more than half of the patients with heart failure (HF). HFpEF has a significant morbidity and mortality and so far no treatment has been clearly demonstrated to improve the outcomes in HFpEF, in contrast to the efficacy of treatment in heart failure with reduced ejection fraction (HFrEF).The failure of proven beneficial drugs in HFrEF to influence the outcome of patients with HFpEF could be related to the heterogeneity of the disease, its various phenotypes and multifactorial pathophysiology, incompletely elucidated yet. The diagnosis of HFpEF could be demanding or even inaccurate. Moreover, the therapeutic strategies were influenced by different cut-offs used to define preserved ejection fraction (EF). From this perspective, the current guidelines have classified HFpEF by an EF\u00a0\u2265\u00a050%, together with a distinct entity, heart failure with mid-range ejection fraction (HFmrEF), defined by an EF ranging from 41-49%.New therapies have been developed to interfere with the mediator pathways of HFpEF at the cellular and molecular level, including mineralocorticoid receptor antagonists, soluble guanylate cyclase stimulators, or angiotensin receptor-neprilysin inhibitors. A number of antidiabetic drugs, such as sodium/glucose cotransporter 2 inhibitors and dipeptidyl peptidase-4 inhibitors are promising options, being under research in large clinical trials. Until the results of ongoing trials shed light on these therapies, guidelines recommend empirical treatment for established HFpEF, and emphasize the crucial role of addressing cardiovascular comorbidities leading to HFpEF, in particular arterial hypertension.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29498023/",
+  "metadata": {
+   "pmid": "29498023",
+   "journal": "Advances in experimental medicine and biology",
+   "year": "2018"
+  }
+ },
+ {
+  "id": "pubmed:39844745",
+  "source": "pubmed",
+  "title": "State of precision medicine for heart failure with preserved ejection fraction in a new therapeutic age.",
+  "text": "Heart failure with preserved ejection fraction (HFpEF) is defined by heart failure (HF) with a left ventricular ejection fraction (LVEF) of at least 50%. HFpEF has a complex and heterogeneous pathophysiology with multiple co-morbidities contributing to its presentation. Establishing the diagnosis of HFpEF can be challenging. Two algorithms, the 'Heavy, 2 or more Hypertensive drugs, atrial Fibrillation, Pulmonary hypertension, Elderly age >60, elevated Filling pressures' (H2FPEF) and the 'Heart Failure Association Pre-test assessment, Echocardiography and natriuretic peptide, Functional testing, Final aetiology' (HFA-PEFF), can help to determine the likelihood of HFpEF in individuals with symptoms of HF. Phenotype clusters defined largely by the total number and types of co-morbidities may delineate groups of patients with HFpEF with different management needs. It is important to recognize alternative diagnoses or HFpEF mimics such as infiltrative cardiomyopathies, coronary artery disease, lung disease, anxiety, depression, anaemia, severe obesity, and physical deconditioning, among others. Treatment with sodium-glucose co-transporter 2 inhibitors (dapagliflozin and empagliflozin) is recommended for all patients with HFpEF unless contraindicated. Future research should consider alternative approaches to guide the initial diagnosis and treatment of HFpEF, including phenotype clustering models and artificial intelligence, and consider whether LVEF is the most useful distinguishing feature for categorizing HF. Ongoing clinical trials are evaluating novel pharmacological and device-based approaches to address the pathophysiological consequences of HFpEF.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39844745/",
+  "metadata": {
+   "pmid": "39844745",
+   "journal": "ESC heart failure",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:37792613",
+  "source": "pubmed",
+  "title": "Esketamine Nasal Spray versus Quetiapine for Treatment-Resistant Depression.",
+  "text": "BACKGROUND: In treatment-resistant depression, commonly defined as a lack of response to two or more consecutive treatments during the current depressive episode, the percentage of patients with remission is low and the percentage with relapse is high. The efficacy and safety of esketamine nasal spray as compared with extended-release quetiapine augmentation therapy, both in combination with ongoing treatment with a selective serotonin reuptake inhibitor (SSRI) or a serotonin-norepinephrine reuptake inhibitor (SNRI), in patients with treatment-resistant depression are unknown. METHODS: In an open-label, single-blind (with raters unaware of group assignments), multicenter, phase 3b, randomized, active-controlled trial, we assigned patients, in a 1:1 ratio, to receive flexible doses (according to the summary of product characteristics) of esketamine nasal spray (esketamine group) or extended-release quetiapine (quetiapine group), both in combination with an SSRI or SNRI. The primary end point was remission, defined as a score of 10 or less on the Montgomery-\u00c5sberg Depression Rating Scale (MADRS), at week 8 (scores range from 0 to 60, with higher scores indicating more severe depression). The key secondary end point was no relapse through week 32 after remission at week 8. All patients were included in the analysis; patients who discontinued the trial treatment were considered as having had an unfavorable outcome (i.e., they were grouped with patients who did not have remission or who had a relapse). Analyses of the primary and key secondary end points were adjusted for age and number of treatment failures. RESULTS: Overall, 336 patients were assigned to the esketamine group and 340 to the quetiapine group. More patients in the esketamine group than in the quetiapine group had remission at week 8 (91 of 336 patients [27.1%] vs. 60 of 340 patients [17.6%]; P\u2009=\u20090.003) and had no relapse through week 32 after remission at week 8 (73 of 336 patients [21.7%] vs. 48 of 340 patients [14.1%]). Over 32 weeks of follow-up, the percentage of patients with remission, the percentage of patients with a treatment response, and the change in the MADRS score from baseline favored e",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37792613/",
+  "metadata": {
+   "pmid": "37792613",
+   "journal": "The New England journal of medicine",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:40172868",
+  "source": "pubmed",
+  "title": "Esketamine Combined With SSRI or SNRI for Treatment-Resistant Depression.",
+  "text": "IMPORTANCE: Treatment-resistant depression (TRD) remains a critical challenge in psychiatry, with limited effective options. Esketamine, a rapid-acting antidepressant, is usually combined with a selective serotonin reuptake inhibitor (SSRI) or a serotonin-norepinephrine reuptake inhibitor (SNRI), but comparative evidence of these combinations' effectiveness in real-world settings is sparse. OBJECTIVE: To determine whether the combination of esketamine\u2009+\u2009SNRI shows differences in clinical outcomes compared to esketamine\u2009+\u2009SSRI in patients with TRD. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study was conducted in September 2024 using data from the TriNetX global health research network, with a 5-year time window from the first esketamine trial. TriNetX data are drawn from real-world clinical settings and use electronic medical records from more than 90 health care centers across 20 countries. Adults with TRD who were treated with esketamine combined with either an SSRI or an SNRI were eligible for inclusion. EXPOSURE: Treatment with esketamine combined with an SSRI (citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, sertraline, or vilazodone) or an SNRI (desvenlafaxine, duloxetine, levomilnacipran, milnacipran, or venlafaxine). MAIN OUTCOMES AND MEASURES: The primary outcomes were all-cause mortality, hospitalization, depression relapse, and suicide attempts. Kaplan-Meier survival analysis was used to estimate survival probabilities, while risk ratios and odds ratios were calculated for all outcomes. RESULTS: In a population-based sample of 61\u202f882 adult participants with TRD who were treated with esketamine combined with either an SSRI or an SNRI, 55\u202f480 participants were selected after applying propensity score matching for age and sex. These patients were divided into 2 matched cohorts: 27\u202f740 patients treated with esketamine\u2009+\u2009SSRI (16\u202f007 female participants [57.7%]; mean [SD] age, 46.0 [21.3] years) and 27\u202f740 treated with esketamine\u2009+\u2009SNRI (16\u202f242 female participants [58.6%]; mean [SD] age, 45.9 [21.9] years). In the entire study population, the incidence of mortality, hospitalizations, depressive relapses, and suicide attempts",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40172868/",
+  "metadata": {
+   "pmid": "40172868",
+   "journal": "JAMA psychiatry",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:17919460",
+  "source": "pubmed",
+  "title": "Treatment of SSRI-resistant depression: a meta-analysis comparing within- versus across-class switches.",
+  "text": "BACKGROUND: Two broad treatment options exist for switching antidepressants for depressed patients who fail to respond to a selective serotonin reuptake inhibitor (SSRI): either a second course of SSRI therapy or a different class of antidepressants. The goal of the present work was to conduct a meta-analysis of studies comparing these two switch strategies. METHODS: Several sources were searched for randomized clinical trials comparing these two switch strategies. RESULTS: Data from four clinical trials (n = 1496) were combined using a random-effects model. Patients randomized to switch to a non-SSRI antidepressant (bupropion, mirtazapine, venlafaxine) were more likely to experience remission than patients switched to a second SSRI (risk ratio = 1.29, p = .007). Pooled remission rates were 28% (for non-SSRIs) and 23.5% (for SSRIs). There was also a nonsignificant trend (p = .1) in the rate of discontinuation due to intolerance favoring the within-class switch strategy (risk ratio = 1.23). There was no difference in response rates between the two treatment groups. CONCLUSIONS: These results suggest a modest yet statistically significant advantage in remission rates when switching patients with SSRI-resistant depression to a non-SSRI rather than an SSRI antidepressant. With the number needed to treat (NNT) statistic as one indicator of clinical significance, nearly 22 SSRI nonresponders would need to be switched to a non-SSRI rather than a second SSRI antidepressant to obtain one additional remitter. This difference falls well below the mark of NNT = 10 suggested by the United Kingdom's National Institute of Clinical Excellence but nonetheless might be of public health relevance given the large number of SSRI-resistant patients switched to an SSRI versus a non-SSRI antidepressant.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17919460/",
+  "metadata": {
+   "pmid": "17919460",
+   "journal": "Biological psychiatry",
+   "year": "2008"
+  }
+ },
+ {
+  "id": "pubmed:21356220",
+  "source": "pubmed",
+  "title": "Modeling treatment-resistant depression.",
+  "text": "Depression is a polygenic and highly complex psychiatric disorder that is currently a major burden on society. Depression is highly heterogeneous in presentation and frequently exhibits high comorbidity with other psychiatric and somatic disorders. Commonly used treatments, such as selective serotonin reuptake inhibitors (SSRIs), are not ideal since only a subset of patients achieve remission. In addition, the reason why some individuals respond to SSRIs while others don't are unknown. Here we begin to ask what the basis of treatment resistance is, and propose new strategies to model this phenomenon in animals. We focus specifically on animal models that offer the appropriate framework to study treatment resistance with face, construct and predictive validity.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21356220/",
+  "metadata": {
+   "pmid": "21356220",
+   "journal": "Neuropharmacology",
+   "year": "2011"
+  }
+ },
+ {
+  "id": "pubmed:37806711",
+  "source": "pubmed",
+  "title": "Treatment-resistant depression in children and adolescents.",
+  "text": "Major depressive disorder (MDD) in children and adolescents is a significant health problem, causing profound impairments in social, academic, and family functioning and substantial morbidity and mortality. Up to 15% of children and adolescents suffer from MDD, and a proportion, around 30 to 40% of them, failed to respond to initial selective serotonin reuptake inhibitor (SSRI) treatment. The only evidence-based recommendation is medication switching to another SSRI and augmentation with cognitive behavioral therapy. Newly developing treatment, including ketamine, transcranial magnetic stimulation, psychotherapy other than cognitive behavioral therapy, and combined pharmacotherapy with other interventions, requires further longitudinal controlled trials regarding efficacy and safety in this vulnerable population.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37806711/",
+  "metadata": {
+   "pmid": "37806711",
+   "journal": "Progress in brain research",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:23212058",
+  "source": "pubmed",
+  "title": "L-methylfolate as adjunctive therapy for SSRI-resistant major depression: results of two randomized, double-blind, parallel-sequential trials.",
+  "text": "OBJECTIVE: The authors conducted two multicenter sequential parallel comparison design trials to investigate the effect of L-methylfolate augmentation in the treatment of major depressive disorder in patients who had a partial response or no response to selective serotonin reuptake inhibitors (SSRIs). METHOD: In the first trial, 148 outpatients with SSRI-resistant major depressive disorder were enrolled in a 60-day study divided into two 30-day periods. Patients were randomly assigned, in a 2:3:3 ratio, to receive L-methylfolate for 60 days (7.5 mg/day for 30 days followed by 15 mg/day for 30 days), placebo for 30 days followed by L-methylfolate (7.5 mg/day) for 30 days, or placebo for 60 days. SSRI dosages were kept constant throughout the study. In the second trial, with 75 patients, the design was identical to the first, except that the l-methylfolate dosage was 15 mg/day during both 30-day periods. RESULTS: In the first trial, no significant difference was observed in outcomes between the treatment groups. In the second trial, adjunctive L-methylfolate at 15 mg/day showed significantly greater efficacy compared with continued SSRI therapy plus placebo on both primary outcome measures (response rate and degree of change in depression symptom score) and two secondary outcome measures of symptom severity. The number needed to treat for response was approximately six in favor of adjunctive L-methylfolate at 15 mg/day. L-Methylfolate was well tolerated, with rates of adverse events no different from those reported with placebo. CONCLUSIONS: Adjunctive L-methylfolate at 15 mg/day may constitute an effective, safe, and relatively well tolerated treatment strategy for patients with major depressive disorder who have a partial response or no response to SSRIs.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23212058/",
+  "metadata": {
+   "pmid": "23212058",
+   "journal": "The American journal of psychiatry",
+   "year": "2012"
+  }
+ },
+ {
+  "id": "pubmed:36103934",
+  "source": "pubmed",
+  "title": "Understanding treatment-resistant depression using \"omics\" techniques: A systematic review.",
+  "text": "BACKGROUND: Treatment-resistant depression (TRD) results in huge healthcare costs and poor patient clinical outcomes. Most studies have adopted a \"candidate mechanism\" approach to investigate TRD pathogenesis, however this is made more challenging due to the complex and heterogeneous nature of this condition. High-throughput \"omics\" technologies can provide a more holistic view and further insight into the underlying mechanisms involved in TRD development, expanding knowledge beyond already-identified mechanisms. This systematic review assessed the information from studies that examined TRD using hypothesis-free omics techniques. METHODS: PubMed, MEDLINE, Embase, APA PsycInfo, Scopus and Web of Science databases were searched on July 2022. 37 human studies met the eligibility criteria, totalling 17,518 TRD patients, 571,402 healthy controls and 62,279 non-TRD depressed patients (including antidepressant responders and untreated MDD patients). RESULTS: Significant findings were reported that implicate the role in TRD of various molecules, including polymorphisms, genes, mRNAs and microRNAs. The pathways most commonly reported by the identified studies were involved in immune system and inflammation, neuroplasticity, calcium signalling and neurotransmitters. LIMITATIONS: Small sample sizes, variability in defining TRD, and heterogeneity in study design and methodology. CONCLUSIONS: These findings provide insight into TRD pathophysiology, proposing future research directions for novel drug targets and potential biomarkers for clinical staging and response to antidepressants (citalopram/escitalopram in particular) and electroconvulsive therapy (ECT). Further validation is warranted in large prospective studies using standardised TRD criteria. A multi-omics and systems biology strategy with a collaborative effort will likely deliver robust findings for translation into the clinic.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36103934/",
+  "metadata": {
+   "pmid": "36103934",
+   "journal": "Journal of affective disorders",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:26937618",
+  "source": "pubmed",
+  "title": "Synaptic plasticity and depression: new insights from stress and rapid-acting antidepressants.",
+  "text": "Depression is a common, devastating illness. Current pharmacotherapies help many patients, but high rates of a partial response or no response, and the delayed onset of the effects of antidepressant therapies, leave many patients inadequately treated. However, new insights into the neurobiology of stress and human mood disorders have shed light on mechanisms underlying the vulnerability of individuals to depression and have pointed to novel antidepressants. Environmental events and other risk factors contribute to depression through converging molecular and cellular mechanisms that disrupt neuronal function and morphology, resulting in dysfunction of the circuitry that is essential for mood regulation and cognitive function. Although current antidepressants, such as serotonin-reuptake inhibitors, produce subtle changes that take effect in weeks or months, it has recently been shown that treatment with new agents results in an improvement in mood ratings within hours of dosing patients who are resistant to typical antidepressants. Within a similar time scale, these new agents have also been shown to reverse the synaptic deficits caused by stress.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26937618/",
+  "metadata": {
+   "pmid": "26937618",
+   "journal": "Nature medicine",
+   "year": "2016"
+  }
+ },
+ {
+  "id": "pubmed:38885815",
+  "source": "pubmed",
+  "title": "Adherence to inhaled corticosteroid therapy and treatment escalation in the Swedish adult asthma population.",
+  "text": "BACKGROUND: Patients with uncontrolled asthma should be evaluated for medication adherence. This study aimed to identify characteristics associated with poor adherence to inhaled corticosteroids (ICS) and to explore adherence prior to treatment escalation. METHODS: This nationwide longitudinal cohort study included adult asthma patients (n\u00a0=\u00a030880) with a healthcare visit including Asthma Control Test (ACT) and registered in the Swedish National Airway Register between 1 July 2017 and 28 February 2019 (index date). Patient data was crosslinked to other national registers. Treatment steps two years pre- and one year post-index, were identified by prescribed drugs. Poor adherence was defined as Medication Possession Ratio <80\u00a0%. RESULTS: Poor adherence was identified in 73\u00a0% of patients in treatment steps 2-5, where of 35\u00a0% had uncontrolled asthma (ACT\u226419). In adjusted models, poor adherence was associated with better disease control; ACT\u226419 (OR 0.78, 95\u00a0% CI 0.71-0.84), short-acting \u03b22-agonist (SABA) overuse (0.69, 0.61-0.79) and exacerbations (0.79, 0.70-0.89) in steps 2-3. Among patients with uncontrolled asthma, poor adherence was associated with SABA overuse (1.71, 1.50-1.95), exacerbations (1.29, 1.15-1.46), current smoking (1.38, 1.21-1.57) and inversely associated with asthma management education (0.85, 0.78-0.93. Similar results were observed in steps 4-5. When investigating post-index treatment, 53\u00a0% remained stationary, 30\u00a0% stepped down and 17\u00a0% escalated treatment. Prior to escalation, 49\u00a0% had poor adherence. CONCLUSIONS: Poor ICS adherence was associated with better asthma control. Among uncontrolled patients, poor adherence was associated with SABA overuse and exacerbations. Our result highlights the importance of asthma management education to improve adherence in uncontrolled patients.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38885815/",
+  "metadata": {
+   "pmid": "38885815",
+   "journal": "Respiratory medicine",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:37438554",
+  "source": "pubmed",
+  "title": "Assessing the Effects of Changing Patterns of Inhaled Corticosteroid Dosing and Adherence with Fluticasone Furoate and Budesonide on Asthma Management.",
+  "text": "INTRODUCTION: Pharmacological asthma management focuses on the use of inhaled corticosteroid (ICS)-containing therapies, which reduce airway inflammation and provide bronchoprotection, improving symptom control and reducing exacerbation risk. ICS underuse due to poor adherence is common, leading to poor clinical outcomes including increased risk of mortality. This article reviews efficacy versus systemic activity profiles for various adherence patterns and dosing regimens of fluticasone furoate (FF)-containing and budesonide (BUD)-containing asthma therapies in clinical trials and real-world studies. METHODS: We performed a structured literature review (1\u00a0January 2000-3\u00a0March 2022) and mathematical modelling analysis of FF-containing and BUD-containing regular daily dosing in patients with mild-to-severe asthma, as-needed BUD/formoterol (FOR) in mild asthma, and BUD/FOR maintenance and reliever therapy (MART) dosing in moderate-to-severe asthma, to assess efficacy (bronchoprotection) and systemic activity (cortisol suppression) profiles of dosing patterns of ICS use in multiple adherence scenarios. RESULTS: A total of 22 manuscripts were included in full-text review and 18 in the model simulations. Focusing on FF-containing or BUD-containing treatments at comparable adherence rates, regular daily FF or FF/vilanterol (VI) dosing provided more prolonged bronchoprotection and fewer systemic effects than daily BUD, daily BUD/FOR, or BUD/FOR MART dosing, especially in low adherence scenarios. In model simulations and the real-world setting, FF/VI generally provided longer bronchoprotection, lower systemic activity, and greater clinical benefits over BUD/FOR as well as consistently higher adherence. CONCLUSION: In this literature review and modelling analysis, FF/VI was found to show clinical advantages on asthma control over BUD/FOR. These findings have implications for helping clinicians select the most suitable inhaled therapy for their patients with asthma.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37438554/",
+  "metadata": {
+   "pmid": "37438554",
+   "journal": "Advances in therapy",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:34153519",
+  "source": "pubmed",
+  "title": "Serum Inhaled Corticosteroid Detection for Monitoring Adherence in Severe Asthma.",
+  "text": "BACKGROUND: Daily inhaled corticosteroids (ICSs) are fundamental to asthma management, but adherence is low. OBJECTIVES: To investigate (1) whether LC-MS/MS could be used to detect ICSs in serum and (2) whether serum levels related to markers of disease severity. METHODS: We collected blood samples over an 8-hour period from patients with severe asthma prescribed at least 1000 \u03bcg daily of beclomethasone dipropionate equivalent. Following baseline sampling, patients were observed taking their usual morning dose. Subsequent blood samples were obtained 1, 2, 4, and 8 hours postinhalation and analyzed by LC-MS/MS. Correlations between serum ICS levels and severity markers were investigated. RESULTS: A total of 60 patients were recruited (41 females; 39 prescribed maintenance prednisolone; mean age, 49 \u00b1 12 years; FEV1, 63 \u00b1 20 %predicted). Eight hours postinhalation, all patients using budesonide (n\u00a0= 10) and beclomethasone dipropionate (15), and all but 1 using fluticasone propionate (28), had detectable serum drug levels. Fluticasone furorate was detected in 2 patients (of 4), ciclesonide in none (of 7). Low adherence by repeat prescription records (<80%) was identified in 43%. Blood ICS levels correlated negatively with exacerbation rate, and (for fluticasone propionate only) positively with FEV1 %predicted. CONCLUSIONS: Commonly used ICSs can be reliably detected in the blood at least 8 hours after dosing, and could therefore be used as a measure of adherence in severe asthma. Higher exacerbation rates and poorer lung function (for fluticasone propionate) were associated with lower blood levels.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34153519/",
+  "metadata": {
+   "pmid": "34153519",
+   "journal": "The journal of allergy and clinical immunology. In practice",
+   "year": "2021"
+  }
+ },
+ {
+  "id": "pubmed:40816497",
+  "source": "pubmed",
+  "title": "Adherence to inhaled corticosteroid medications after an asthma exacerbation and the risk of subsequent exacerbations.",
+  "text": "BACKGROUND: Data on the duration of improved adherence to controller medications after an exacerbation and its impact on asthma outcomes are inconsistent. OBJECTIVE: To describe levels and changes in adherence to inhaled corticosteroid (ICS)-containing medication after a severe exacerbation and the association with future exacerbation risk. METHODS: This retrospective cohort study used data from Optum's deidentified Clinformatics Data Mart Database (October 2015-December 2023). Patients with asthma, 1 or more severe exacerbations, and adherence to ICS-containing therapy (proportion of days covered [PDC]) of less than 80% in the 3 months before an exacerbation were included. Primary and secondary end points were the annualized asthma exacerbation rate and the time to the first subsequent severe exacerbation. End points were compared between patients who improved adherence in the 3 months after the qualifying exacerbation to 80% or more and those who remained at PDC less than 80%. Inverse probability of treatment weighting accounted for between-group imbalances. RESULTS: Of 68,398 participants, 85% stayed less than 80% PDC, whereas 15% improved to PDC 80% or more at 3 months after the qualifying exacerbation. Of patients with improved PDC, only 40%, 31%, and 22% maintained PDC 80% or more at 3 to 6, 6 to 9, and 9 to 12 months after the qualifying exacerbation, respectively. Improving adherence to PDC 80% or more in the 3 months after the qualifying exacerbation did not reduce annualized asthma exacerbation rate (rate ratio: 0.958 [95% CI 0.912-1.007]) or increase the time to the next exacerbation (hazard ratio: 0.997 [95% CI 0.954-1.041]). Results were consistent in sensitivity analyses. CONCLUSION: Improvement in adherence to ICS-containing therapy after a severe exacerbation was transient and not beneficial for exacerbation outcomes, indicating a need to consider alternative treatment strategies in patients with asthma.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40816497/",
+  "metadata": {
+   "pmid": "40816497",
+   "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+   "year": "2026"
+  }
+ },
+ {
+  "id": "pubmed:31053357",
+  "source": "pubmed",
+  "title": "Inhaled corticosteroid-phobia and childhood asthma: Current understanding and management implications.",
+  "text": "Asthma is the most prevalent chronic disease in children. Inhaled corticosteroids (ICS) is the first-line controller therapy for children with persistent asthma, however, suboptimal compliance to ICS therapy remains as a major obstacle in paediatric asthma management. Steroid-phobia, the fear of side-effects and subsequent aversion of ICS, has been widely reported in parents of asthmatic children. The reported prevalence of steroid-phobia varies widely from 19% to 67% in different populations. The concerns about ICS frequently raised by parents include growth suppression, weight gain, bone weakness, addiction and psychiatric disturbances. Outside of growth suppression, which is statistically significant yet mild in clinical studies, the other concerns are not evidence-based and are misconceptions. Conflicting results have been reported regarding the impact of steroid-phobia on ICS compliance. In contrast, steroid-phobia has consistent and negative effects on asthma control in children. While asthma educational programmes have demonstrable benefits in general paediatric populations, the generalisability of such programmes to steroid-phobic parents remains undetermined. There is a paucity of data on specific educational programmes to clear misconceptions and reduce steroid-phobia. Given the continually raising prevalence of paediatric asthma, high-quality studies are warranted to investigate the prevalence and impact of steroid-phobia, with an ultimate goal of developing effective strategies to tackle steroid-phobia and improve asthma care in children.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31053357/",
+  "metadata": {
+   "pmid": "31053357",
+   "journal": "Paediatric respiratory reviews",
+   "year": "2020"
+  }
+ },
+ {
+  "id": "pubmed:38518866",
+  "source": "pubmed",
+  "title": "Assessing Inhaled Corticosteroid Adherence and Responsiveness in Severe Asthma Using Beclometasone Dipropionate/Formoterol NEXThaler Dose-Counting and Nitric Oxide Monitoring.",
+  "text": "BACKGROUND: Sixty-five percent of people with severe asthma and a fractional exhaled nitric oxide (Feno) greater than or equal to 45 parts per billion (ppb) are nonadherent to inhaled corticosteroids (ICSs). Digital devices recording both time of use and inhaler technique identify nonadherence and ICS responsiveness but are not widely available. As the NEXThaler dose counter activates only at an inspiratory flow rate of 35 L/min, this may provide an alternative to identifying ICS responsiveness. OBJECTIVE: To assess ICS adherence and responsiveness in severe asthma using beclometasone/formoterol (200/6 \u03bcg) NEXThaler (BFN) dose-counting. METHODS: Patients with severe asthma with a Feno greater than or equal to 45 ppb were invited to use BFN in place of their usual ICS/long-acting \u03b22-agonist. Feno, 6-item Asthma Control Questionnaire score, lung function, and blood eosinophil count were monitored for 3 months. A log10\u0394Feno of greater than or equal to 0.24 was used to define Feno suppression as the primary marker of ICS responsiveness at day\u00a028. RESULTS: Twenty-seven of 48 (56%) patients demonstrated significant Feno suppression at month 1 (median pre-114, post-48 ppb, P < .001). A small but significant reduction occurred in Feno nonsuppressors. The 6-item Asthma Control Questionnaire score fell a median 1.2 units in Feno suppressors (P < .001) and 0.5 units in nonsuppressors (P\u00a0= .025). These effects were sustained until month 3 in Feno suppressors, with a significant improvement in FEV1 and blood eosinophils. Sixty-seven percent (18 of 27) of those with baseline ICS/long-acting \u03b22-agonist prescription refills of 80% or more were Feno suppressors, suggesting prior nonadherence despite adequate prescription collection. Seventy-nine percent of Feno suppressors did not require biologics within mean 11.4 months from initial dose counting. CONCLUSIONS: BFN dose-counting identifies ICS responsiveness in severe asthma with the implication that these patients may not need to progress to biological therapies.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38518866/",
+  "metadata": {
+   "pmid": "38518866",
+   "journal": "The journal of allergy and clinical immunology. In practice",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:35613744",
+  "source": "pubmed",
+  "title": "Assessing adherence to inhaled therapies in asthma and the emergence of electronic monitoring devices.",
+  "text": "Infrequent use of inhaled corticosteroids (ICS) and/or over-reliance of short-acting \u03b2-agonists (SABA) are recognised as key contributors to increased morbidity and mortality in asthma. The most frequent measures of ICS adherence and SABA use rely on patient-reported questionnaires or prescription refill records, neither of which are considered sufficiently reliable. Technological advancements in the development of electronic monitoring of inhaler devices allow for monitoring of use, as well as recording of and feedback on inhaler technique for some devices. Most electronic monitoring devices (EMDs) are paired with a smartphone application, allowing patients to set reminders and display both preventer and reliever use over time. This allows identification of intentional and unintentional ICS non-adherence as well as frequency of SABA use. This information assists clinicians in distinguishing difficult-to-control from severe asthma. Although additional evidence is required to assess the impact of EMDs on clinical outcome measures such as exacerbation rate, the introduction of EMDs into the asthma armoury is a significant step forward in asthma care with the potential to improve asthma-related outcomes.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35613744/",
+  "metadata": {
+   "pmid": "35613744",
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:33276846",
+  "source": "pubmed",
+  "title": "Perioperative Venous Thromboembolism Prophylaxis.",
+  "text": "Venous thromboembolism (VTE) is a preventable cause of postoperative morbidity and mortality; however, audits suggest that the use of thromboprophylaxis is underused. In this review, we describe our approach to prevention of postoperative VTE and provide guidance on how to formulate an optimal VTE prophylaxis plan. We recommend that all patients undergo thrombosis- and bleeding-risk assessment as part of their preoperative evaluation. The risk of thrombosis can be estimated based on patient- and procedure-specific factors, using validated risk-assessment models such as the Caprini score. There are no validated models to predict perioperative bleeding; however, several risk factors have been proposed. Patients should ambulate early and frequently after surgery. We recommend no additional prophylaxis in patients at very low risk of VTE (Caprini score 0). Patients at low risk of VTE (Caprini 1 to 2) are recommended to receive either mechanical or pharmacological prophylaxis. Patients at moderate (Caprini 3 to 4) to high risk of VTE (Caprini \u22655) are recommended pharmacological prophylaxis either alone or combined with mechanical prophylaxis. Patients at high risk of bleeding should receive mechanical prophylaxis until their risk of bleeding is reduced and pharmacological prophylaxis can be reconsidered. Populations for which the Caprini score has not been validated (such as orthopedic surgery) are recommended prophylaxis based on individual and procedure-specific risk factors. Prophylaxis is typically continued until the patient is ambulatory or until hospital dismissal; however, longer durations can be considered in certain circumstances (high-risk patients undergoing malignant abdominopelvic operations, bariatric operations, and certain orthopedic operations).",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33276846/",
+  "metadata": {
+   "pmid": "33276846",
+   "journal": "Mayo Clinic proceedings",
+   "year": "2020"
+  }
+ },
+ {
+  "id": "pubmed:29499826",
+  "source": "pubmed",
+  "title": "Venous Thromboembolism Prophylaxis in Shoulder Surgery.",
+  "text": "The incidence of venous thromboembolic events (VTEs) complicating shoulder surgery is difficult to estimate. Case reports, retrospective studies, prospective studies, and systematic reviews vary in terms of separating symptomatic versus asymptomatic VTEs, those occurring in the upper versus lower extremities, and those leading to pulmonary embolism. Reported rates vary between 0.02% and 13%. Arthroplasty is associated with a higher incidence than arthroscopy. Surgery for fracture presents increased risk. Mechanical prophylaxis using compression devices could be considered given its favorable risk-benefit profile. Chemical prophylaxis should be considered for high-risk patients. Evidence-based criteria cannot be obtained from current literature on VTEs after shoulder surgery.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29499826/",
+  "metadata": {
+   "pmid": "29499826",
+   "journal": "The Orthopedic clinics of North America",
+   "year": "2018"
+  }
+ },
+ {
+  "id": "pubmed:37606428",
+  "source": "pubmed",
+  "title": "Venous Thromboembolism Prophylaxis in Major Orthopedic Surgeries and Factor XIa Inhibitors.",
+  "text": "Venous thromboembolism (VTE), comprising pulmonary embolism (PE) and deep vein thrombosis (DVT), poses a significant risk during and after hospitalization, particularly for surgical patients. Among various patient groups, those undergoing major orthopedic surgeries are considered to have a higher susceptibility to PE and DVT. Major lower-extremity orthopedic procedures carry a higher risk of symptomatic VTE compared to most other surgeries, with an estimated incidence of ~4%. The greatest risk period occurs within the first 7-14 days following surgery. Major bleeding is also more prevalent in these surgeries compared to others, with rates estimated between 2% and 4%. For patients undergoing major lower-extremity orthopedic surgery who have a low bleeding risk, it is recommended to use pharmacological thromboprophylaxis with or without mechanical devices. The choice of the initial agent depends on the specific surgery and patient comorbidities. First-line options include low-molecular-weight heparins (LMWHs), direct oral anticoagulants, and aspirin. Second-line options consist of unfractionated heparin (UFH), fondaparinux, and warfarin. For most patients undergoing knee or hip arthroplasty, the initial agents recommended for the early perioperative period are LMWHs (enoxaparin or dalteparin) or direct oral anticoagulants (rivaroxaban or apixaban). In the case of hip fracture surgery, LMWH is recommended as the preferred agent for the entire duration of prophylaxis. However, emerging factor XI(a) inhibitors, as revealed by a recent meta-analysis, have shown a substantial decrease in the occurrence of VTE and bleeding events among patients undergoing major orthopedic surgery. This discovery poses a challenge to the existing paradigm of anticoagulant therapy in this specific patient population and indicates that factor XI(a) inhibitors hold great promise as a potential strategy to be taken into serious consideration.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37606428/",
+  "metadata": {
+   "pmid": "37606428",
+   "journal": "Medical sciences (Basel, Switzerland)",
+   "year": "2023"
+  }
+ },
+ {
+  "id": "pubmed:30840115",
+  "source": "pubmed",
+  "title": "Perioperative venous thromboembolism prophylaxis in prostate cancer surgery.",
+  "text": "PURPOSE: To describe a patient and procedure specific approach to selecting Venous thromboembolism (VTE) prophylaxis for men who undergo radical prostatectomy. METHODS: We performed a literature search and narrative review of VTE after radical prostatectomy. We describe the current paradigm of perioperative thromboprophylaxis and underlying rationale. Relevant findings from the European Association of Urology thromboprophylaxis guidelines are interpreted and summarized. RESULTS: The use of extended post-operative thromboprophylaxis for patients who undergo radical prostatectomy is appropriate when the risk of symptomatic VTE outweighs the risk of major bleeding. Patient and procedure factors impact VTE risk. Patient risk can be stratified as low, moderate or high based on 4 factors; age\u2009>\u200975, BMI\u2009>\u200935, VTE in a first degree relative, and personal history of VTE. Procedure risk of VTE and bleeding can be stratified by modality of surgery (open, laparoscopic, robotic) and extent of pelvic lymphadenectomy. Using these factors, patients at the lowest risk for VTE will have an expected incidence of VTE of 0.4-0.8% and those at highest risk from 1.5 to 15.7%. Incidence of major bleeding ranges from 0.4 to 1.4%. These ranges emphasize the need to consider the net benefit for each specific patient. Use of mechanical prophylaxis is supported by weaker evidence but has fewer harms and is likely reasonable for most patients. CONCLUSION: Many patients who undergo radical prostatectomy will benefit from extended post-operative thromboprophylaxis. Risk of thrombosis is likely higher with open approach and extended lymph node dissection. The net benefit of treatment should be considered using patient- and procedure-specific criteria. When the net benefit is negligible or possibly harmful no pharmacological thromboprophylaxis should be used.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30840115/",
+  "metadata": {
+   "pmid": "30840115",
+   "journal": "World journal of urology",
+   "year": "2020"
+  }
+ },
+ {
+  "id": "pubmed:30683604",
+  "source": "pubmed",
+  "title": "Venous thromboembolism in colorectal surgery: Incidence, risk factors, and prophylaxis.",
+  "text": "Colorectal surgery is associated with a high risk of perioperative venous thromboembolism (VTE), and this risk is especially high following colorectal cancer resection and surgery for inflammatory bowel disease. Previous analyses of large databases have reported the incidence of postoperative VTE in this population to be approximately 1.1%-2.5%. Therefore, to minimize this risk, patients should be offered appropriate prophylaxis, which may involve a combination of mechanical and pharmacologic prophylaxis with low-dose unfractionated heparin or low molecular weight heparin as recommended by several guidelines. Prior to initiation of treatment, appropriate risk stratification should be performed according to the patients' basic and disease-related as well as procedure-related risk factors, and post-operative factors. Furthermore, a risk-benefit calculation that takes into account patients' VTE and bleeding risk should be performed prior to starting pharmacologic prophylaxis and to help determine the duration of treatment.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30683604/",
+  "metadata": {
+   "pmid": "30683604",
+   "journal": "Asian journal of surgery",
+   "year": "2019"
+  }
+ },
+ {
+  "id": "pubmed:38964986",
+  "source": "pubmed",
+  "title": "Screening and Prophylaxis for Venous Thromboembolism in Pediatric Surgery: A Systematic Review.",
+  "text": "OBJECTIVE: The American Pediatric Surgical Association Outcomes and Evidence-Based Practice Committee conducted a systematic review to describe the epidemiology of venous thromboembolism (VTE) in pediatric surgical and trauma patients and develop recommendations for screening and prophylaxis. METHODS: The Medline (Ovid), Embase, Cochrane, and Web of Science databases were queried from January 2000 through December 2021. Search terms addressed the following topics: incidence, ultrasound screening, and mechanical and pharmacologic prophylaxis. The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) guidelines were followed. Consensus recommendations were derived based on the best available literature. RESULTS: One hundred twenty-four studies were included. The incidence of VTE in pediatric surgical populations is 0.29% (Range\u00a0=\u00a00.1%-0.48%) and directly correlates with surgery type, transfusion, prolonged anesthesia, malignancy, congenital heart disease, inflammatory bowel disease, infection, and female sex. The incidence of VTE in pediatric trauma populations is 0.25% (Range\u00a0=\u00a00.1%-0.8%) and directly correlates with injury severity, major surgery, central line placement, body mass index, spinal cord injury, and length-of-stay. Routine ultrasound screening for VTE is not recommended. Consider sequential compression devices in at-risk nonmobile, pediatric surgical patients when an appropriate sized device is available. Consider mechanical prophylaxis alone or with pharmacologic prophylaxis in adolescents >15\u00a0y and post-pubertal children <15\u00a0y with injury severity scores >25. When utilizing pharmacologic prophylaxis, low molecular weight heparin is superior to unfractionated heparin. CONCLUSIONS: While VTE remains an infrequent complication in children, consideration of mechanical and pharmacologic prophylaxis is appropriate in certain populations. TYPE OF STUDY: Systematic Review of level 2-4 studies. LEVEL OF EVIDENCE: Level 3-4.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38964986/",
+  "metadata": {
+   "pmid": "38964986",
+   "journal": "Journal of pediatric surgery",
+   "year": "2024"
+  }
+ },
+ {
+  "id": "pubmed:29499827",
+  "source": "pubmed",
+  "title": "Venous Thromboembolism Disease Prophylaxis in Foot and Ankle Surgery.",
+  "text": "There are limited data to guide the use of venous thromboembolism disease (VTED) prophylaxis after foot and ankle surgery. Although there is general consensus that the overall risk is lower than after hip or knee replacement, subpopulations of patients may be at relatively heightened risk. Furthermore, existing data are often conflicting regarding the efficacy of prophylaxis, with little acknowledgment of the tradeoffs between VTED prophylaxis and potential complications associated with the use of such medications. This article provides an overview of currently available evidence to guide decision making regarding VTED prophylaxis in patients who undergo foot and ankle surgery.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29499827/",
+  "metadata": {
+   "pmid": "29499827",
+   "journal": "The Orthopedic clinics of North America",
+   "year": "2018"
+  }
+ },
+ {
+  "id": "pubmed:33793326",
+  "source": "pubmed",
+  "title": "Guideline-Driven Management of Hypertension: An Evidence-Based Update.",
+  "text": "Several important findings bearing on the prevention, detection, and management of hypertension have been reported since publication of the 2017 American College of Cardiology/American Heart Association Blood Pressure Guideline. This review summarizes and places in context the results of relevant observational studies, randomized clinical trials, and meta-analyses published between January 2018 and March 2021. Topics covered include blood pressure measurement, patient evaluation for secondary hypertension, cardiovascular disease risk assessment and blood pressure threshold for drug therapy, lifestyle and pharmacological management, treatment target blood pressure goal, management of hypertension in older adults, diabetes, chronic kidney disease, resistant hypertension, and optimization of care using patient, provider, and health system approaches. Presenting new information in each of these areas has the potential to increase hypertension awareness, treatment, and control which remain essential for the prevention of cardiovascular disease and mortality in the future.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33793326/",
+  "metadata": {
+   "pmid": "33793326",
+   "journal": "Circulation research",
+   "year": "2021"
+  }
+ },
+ {
+  "id": "pubmed:40358717",
+  "source": "pubmed",
+  "title": "Efficacy of targeting high mean arterial pressure for older patients with septic shock (OPTPRESS): a multicentre, pragmatic, open-label, randomised controlled trial.",
+  "text": "PURPOSE: We examined the effect of a high-target mean arterial pressure (MAP) on septic shock in a previously underrepresented region. METHODS: A multicentre, pragmatic, open-label, randomised controlled trial was conducted in 29 hospitals in Japan, where the prevalence of chronic hypertension among older individuals is 66.9%. Patients who were diagnosed with septic shock, aged\u2009\u2265\u200965\u00a0years, and admitted to an intensive care unit were randomised 1:1 to the high (target MAP\u2009=\u200980-85\u00a0mmHg) or control (target MAP\u2009=\u200965-70\u00a0mmHg) groups from 1 July 2021 to 12 December 2023. The target MAP was maintained for 72\u00a0h or until vasopressors were no longer required. The primary outcome was the 90-day all-cause mortality. Secondary outcomes included organ support-free days and adverse events. RESULTS: The trial was terminated early on the basis of the interim analysis results, suggesting the harm of the high-target strategy. Of the 518 patients, 258 were in the high-target group, and 260 were in the control group. By 90\u00a0days after randomisation, 101 patients (39.3%) in the high-target group and 74 (28.6%) in the control group had died from any cause (risk difference\u2009=\u200910.7; 95% confidence interval, 2.6-18.9). Renal replacement therapy-free days at 28\u00a0days were shorter in the high-target group. No clinical benefits for any outcome were observed in any subpopulation, including those with known chronic hypertension. CONCLUSION: Among older patients with septic shock, high-target MAP significantly increased mortality compared with standard care. TRIAL REGISTRATION: UMIN Clinical Trials Registry; UMIN000041775; 13 September 2020.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40358717/",
+  "metadata": {
+   "pmid": "40358717",
+   "journal": "Intensive care medicine",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:28787537",
+  "source": "pubmed",
+  "title": "Blood pressure targets for hypertension in older adults.",
+  "text": "BACKGROUND: Eight out of 10 major antihypertensive trials in older adults attempted to achieve a target systolic blood pressure (BP) less than 160 mmHg. Collectively these trials demonstrated benefit for treatment, as compared to no treatment, for an older adult with BP greater than 160 mmHg. However an even lower BP target of less than 140 mmHg is commonly applied to all age groups. At the present time it is not known whether a lower or higher BP target is associated with better cardiovascular outcomes in older adults. OBJECTIVES: To assess the effects of a higher (less than 150 to 160/95 to 105 mmHg) BP target compared to the lower BP target of less than 140/90 mmHg in hypertensive adults 65 years of age or older. SEARCH METHODS: The Cochrane Hypertension Information Specialist searched the following databases for randomised controlled trials up to February 2017: the Cochrane Hypertension Specialised Register, MEDLINE, Embase, ClinicalTrials.gov and the World Health Organization International Clinical Trials Registry Platform. We also contacted authors of relevant papers regarding further published and unpublished work. SELECTION CRITERIA: Randomised trials, of at least one year's duration, conducted on hypertensive adults aged 65 years or older, which report the effect on mortality and morbidity of a higher systolic or diastolic BP treatment target (whether ambulatory, home, or office measurements) in the range of systolic BP less than 150 to 160 mmHg or diastolic BP less than 95 to 105 mmHg as compared to a lower BP treatment target of less than 140/90 mmHg or lower. DATA COLLECTION AND ANALYSIS: Two authors independently screened and selected trials for inclusion, assessed risk of bias, and extracted data. We combined data for dichotomous outcomes using the risk ratio (RR) with 95% confidence interval (CI) and for continuous outcomes we used mean difference (MD). Primary outcomes were all-cause mortality, stroke, institutionalisation, and cardiovascular serious adverse events. Secondary outcomes included cardiovascular mortality, non-cardiovascular mortality, unplanned hospitalisation, each component of cardiovascular serious adverse events separately (incl",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28787537/",
+  "metadata": {
+   "pmid": "28787537",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": "2017"
+  }
+ },
+ {
+  "id": "pubmed:34757122",
+  "source": "pubmed",
+  "title": "Diagnosis and treatment of arterial hypertension 2021.",
+  "text": "In the last 4 years, several evidence-based, national, and international guidelines on the management of arterial hypertension have been published, mostly with concordant recommendations, but in some aspects with discordant opinions. This in-depth review takes these guidelines into account but also addresses several new data of interest. Although being somewhat obvious and simple, accurate blood pressure (BP) measurement with validated devices is the cornerstone of the diagnosis of hypertension, but out-of-office BP measurements are of crucial importance as well. Simplified antihypertensive drug treatment such as single-pill combinations enhances the adherence to medication and speeds up the process of getting into the BP target range, a goal not so far adequately respected. Recommended (single-pill) combination therapy includes diuretics as part of the first step of antihypertensive therapy, and updated analysis does not provide evidence to exclude diuretics from this first step because of the recently discussed potential risk of increasing cancer incidence. Target BP goals need to be individualized, according to comorbidities, hypertension-mediated organ damage, coexistence of cardiovascular risk factors (including age), frailty in older patients, and individual tolerability. There are also concordant recommendations in the guidelines that an office BP between 120 and 140 mm\u00a0Hg systolic and between 70 and 80 mm\u00a0Hg diastolic should be achieved. The BP target of Kidney Disease: Improving Global Outcomes for hypertensive patients with chronic kidney disease are not applicable for clinical practice because they heavily rely on 1 study that used a study-specific, nontransferable BP measurement technique and excluded the most common cause of chronic kidney disease, namely, diabetic nephropathy. Actual data even from a prospective trial on chronotherapy have to be disregarded, and antihypertensive medication should not be routinely dosed at bedtime. Rigorously conducted trials justify the revival of renal denervation for treatment of (at least, but not only) uncontrolled and treatment-resistant hypertension.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34757122/",
+  "metadata": {
+   "pmid": "34757122",
+   "journal": "Kidney international",
+   "year": "2022"
+  }
+ },
+ {
+  "id": "pubmed:27195814",
+  "source": "pubmed",
+  "title": "Intensive vs Standard Blood Pressure Control and Cardiovascular Disease Outcomes in Adults Aged \u226575 Years: A Randomized Clinical Trial.",
+  "text": "IMPORTANCE: The appropriate treatment target for systolic blood pressure (SBP) in older patients with hypertension remains uncertain. OBJECTIVE: To evaluate the effects of intensive (<120 mm Hg) compared with standard (<140 mm Hg) SBP targets in persons aged 75 years or older with hypertension but without diabetes. DESIGN, SETTING, AND PARTICIPANTS: A multicenter, randomized clinical trial of patients aged 75 years or older who participated in the Systolic Blood Pressure Intervention Trial (SPRINT). Recruitment began on October 20, 2010, and follow-up ended on August 20, 2015. INTERVENTIONS: Participants were randomized to an SBP target of less than 120 mm Hg (intensive treatment group, n\u2009=\u20091317) or an SBP target of less than 140 mm Hg (standard treatment group, n\u2009=\u20091319). MAIN OUTCOMES AND MEASURES: The primary cardiovascular disease outcome was a composite of nonfatal myocardial infarction, acute coronary syndrome not resulting in a myocardial infarction, nonfatal stroke, nonfatal acute decompensated heart failure, and death from cardiovascular causes. All-cause mortality was a secondary outcome. RESULTS: Among 2636 participants (mean age, 79.9 years; 37.9% women), 2510 (95.2%) provided complete follow-up data. At a median follow-up of 3.14 years, there was a significantly lower rate of the primary composite outcome (102 events in the intensive treatment group vs 148 events in the standard treatment group; hazard ratio [HR], 0.66 [95% CI, 0.51-0.85]) and all-cause mortality (73 deaths vs 107 deaths, respectively; HR, 0.67 [95% CI, 0.49-0.91]). The overall rate of serious adverse events was not different between treatment groups (48.4% in the intensive treatment group vs 48.3% in the standard treatment group; HR, 0.99 [95% CI, 0.89-1.11]). Absolute rates of hypotension were 2.4% in the intensive treatment group vs 1.4% in the standard treatment group (HR, 1.71 [95% CI, 0.97-3.09]), 3.0% vs 2.4%, respectively, for syncope (HR, 1.23 [95% CI, 0.76-2.00]), 4.0% vs 2.7% for electrolyte abnormalities (HR, 1.51 [95% CI, 0.99-2.33]), 5.5% vs 4.0% for acute kidney injury (HR, 1.41 [95% CI, 0.98-2.04]), and 4.9% vs 5.5% for injurious falls (HR, 0.91 [95% CI, 0.65-1.29]).",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27195814/",
+  "metadata": {
+   "pmid": "27195814",
+   "journal": "JAMA",
+   "year": "2016"
+  }
+ },
+ {
+  "id": "pubmed:41064861",
+  "source": "pubmed",
+  "title": "Systolic Blood Pressure Time in Target Range and Acute Kidney Injury in Patients With Hypertension.",
+  "text": "BACKGROUND: Acute kidney injury (AKI) is a serious complication of hypertension management. However, the association between systolic blood pressure (SBP) time in target range (TTR) and the risk of AKI remains unclear. METHODS: This is a post hoc analysis of the SPRINT (Systolic Blood Pressure Intervention Trial). Participants were randomly assigned to intensive (<120 mm\u2009Hg) or standard (<140 mm\u2009Hg) SBP treatment arms. SBP TTR was defined as 110 to 130 mm\u2009Hg for the intensive arm and 120 to 140 mm\u2009Hg for the standard arm over 3 months. The primary outcome was incident AKI. The secondary outcome was the severity of AKI based on the modified Kidney Disease: Improving Global Outcomes criteria. Competing risk models were used to estimate the relationship between SBP TTR and AKI. RESULTS: Among 8985 participants, 258 developed AKI (incidence, 7.62 per 1000 person-years). Each 1-SD increase in SBP TTR was associated with a 14% lower risk of AKI (hazard ratio, 0.86 [95% CI, 0.75-0.97]; P=0.017). No significant interaction was observed between treatment assignment (Pinteraction=0.930). Compared with participants with lower TTR (0%-<59%), those with higher TTR (59%-100%) had a lower risk of AKI events (hazard ratio, 0.69 [95% CI, 0.53-0.91]; P=0.008). By treatment arm, hazard ratios (95% CIs) for standard/lower versus intensive/lower, standard/higher, and intensive/higher were 1.70 (1.23-2.38; P=0.002), 0.68 (0.45-1.03; P=0.070), and 1.19 (0.81-1.75; P=0.470), respectively. CONCLUSIONS: Higher SBP TTR was associated with a lower risk of AKI, independent of treatment intensity, underscoring the importance of sustained blood pressure management. REGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT01206062.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41064861/",
+  "metadata": {
+   "pmid": "41064861",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": "2025"
+  }
+ },
+ {
+  "id": "pubmed:37968125",
+  "source": "pubmed",
+  "title": "Intensive blood pressure control on arterial stiffness among older patients with hypertension.",
+  "text": "BACKGROUND: Arterial stiffening increases with age and blood pressure and is associated with cardiovascular disease (CVD), but the relationship between blood pressure lowering and arterial stiffening is still uncertain, especially in older people. This study aimed to evaluate the effect of intensive blood pressure treatment on the progression of arterial stiffness and risk of CVD in older patients with hypertension. METHODS: The Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients (STEP) trial was a multicenter, randomized, controlled trial performed at 42 clinical centers throughout China, and 8511 patients aged 60-80 years with essential hypertension were enrolled and randomly assigned to systolic blood pressure (SBP) target of 110 mmHg to <130 mmHg (intensive treatment) or 130 mmHg to <150 mmHg (standard treatment). Patients underwent repeated examinations of the brachial-ankle pulse wave velocity (baPWV) and ankle-brachial index (ABI) at baseline, and the arterial stiffness was evaluated at the 3-year follow-up. A total of 5339 patients who had twice repeated measurements were included in this study. Changes in arterial stiffness between the intensive and standard treatment groups were analyzed using a multivariate linear regression model. The Cox proportional hazard regression model was used to evaluate the effect of intensive treatment on primary CVD outcomes. RESULTS: The changes in baPWV were 61.5 cm/s (95% confidence interval [CI]: 49.8-73.2 cm/s) in the intensive treatment group and 98.4 cm/s (95% CI: 86.7-110.1 cm/s) in the standard treatment group ( P <0.001). Intensive treatment significantly delayed the progression of arterial stiffness, with an annual change of 23.1 cm\u00b7s -1 \u00b7year -1vs. 36.7 cm\u00b7s -1 \u00b7year -1 of baPWV in the intensive and standard treatment groups, respectively. During a median follow-up period of 3.36 years, primary CVD outcomes occurred in 77 (2.9%) patients in the intensive treatment group compared with 93 (3.5%) in the standard treatment group. Intensive treatment resulted in a significantly lower CVD risk in patients aged 70-80 years or with SBP <140 mmHg. CONCLUSION: Intensive blood pressure control wit",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37968125/",
+  "metadata": {
+   "pmid": "37968125",
+   "journal": "Chinese medical journal",
+   "year": "2024"
+  }
+ }
+]
